@@ -1,0 +1,425 @@
+[
+  {
+    "videoId": "qh5tP6PBZ6U",
+    "title": "How AI Agent Memory Works: MemGPT & Memory Types | Stanford CS329Z Lecture 7 with Michael Ryan",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-15",
+    "durationSeconds": 4734,
+    "views": 48031,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z \n\nLecture Overview: \nWhy do AI agents forget, and how do you give them memory? In this Stanford CS329Z: Engineering AI Agents lecture, Michael Ryan explains the four types of agent memory (working, episodic, semantic, procedural), how to store memories in files, databases, or knowledge graphs, and the main architecture patterns: skill libraries like Voyager, tiered memory like MemGPT, reflective consolidation, and memory maintenance with A-MEM and Mem0. He closes with memory benchmarks and open problems in forgetting, privacy, and over-personalization.\n\nSpeaker Michael Ryan\n\nMichael Ryan is a CS PhD student at Stanford University developing human-centered, open-source AI systems that augment human intelligence and reflect the plurality of human values. His contributions to the DSPy open-source project enable developers to optimize multi-stage AI systems, and his algorithms are used for automatic AI prompt optimization at Meta, Google, Dropbox, Amazon, and other organizations.\n\nCourse website: https://cs329z.stanford.edu/\n\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 10/14/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #AgenticAI #Stanford",
+    "choice": [
+      "Michael Ryan",
+      "Course",
+      "Agent",
+      7,
+      "Agent memory, MemGPT and memory types."
+    ],
+    "source": "https://www.youtube.com/watch?v=qh5tP6PBZ6U",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "TlX_ft_PQIM",
+    "title": "Multi-Agent Systems: When More Agents Help or Hurt | Stanford CS329Z Lecture 8 with Michael Ryan",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-16",
+    "durationSeconds": 4735,
+    "views": 32982,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z \n\nLecture Overview:\nAre multi-agent systems better than a single AI agent? Often not. In this Stanford CS329Z: Engineering AI Agents lecture, Michael Ryan explains when to use one agent vs. many, orchestration patterns (orchestrator-worker, swarm, hybrid), how agents communicate through handoffs, message boards, and Google's Agent2Agent (A2A) protocol, coordination tools like task ledgers, shared memory, and git worktrees, and the research on why multi-agent systems fail.\n\nSpeaker: Michael Ryan\n\nMichael Ryan is a CS PhD student at Stanford University developing human-centered, open-source AI systems that augment human intelligence and reflect the plurality of human values. His contributions to the DSPy open-source project enable developers to optimize multi-stage AI systems, and his algorithms are used for automatic AI prompt optimization at Meta, Google, Dropbox, Amazon, and other organizations.\n\nCourse website: https://cs329z.stanford.edu/\n\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 10/19/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #AgenticAI #Stanford",
+    "choice": [
+      "Michael Ryan",
+      "Course",
+      "Agent",
+      8,
+      "Design tradeoffs in multi-agent systems."
+    ],
+    "source": "https://www.youtube.com/watch?v=TlX_ft_PQIM",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "e_m99aR7_3Q",
+    "title": "Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) | Stanford CS329Z Lecture 9 with Michael Ryan",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-17",
+    "durationSeconds": 4834,
+    "views": 28481,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z \n\nLecture Overview:\nShould you optimize your AI agent's prompts or fine-tune its weights? In this Stanford CS329Z: Engineering AI Agents lecture, Michael Ryan, whose prompt-optimization algorithms are used across industry, covers when optimization pays off, context optimization (bootstrapped few-shot, OPRO, MIPROv2, TextGrad, GEPA), weight optimization (SFT on agent rollouts, PPO vs. GRPO, on-policy distillation), agents as optimizers (Darwin Gödel Machine, autoresearch), and a practical guide to choosing between prompts and weights.\n\nSpeaker: Michael Ryan\n\nMichael Ryan is a CS PhD student at Stanford University developing human-centered, open-source AI systems that augment human intelligence and reflect the plurality of human values. His contributions to the DSPy open-source project enable developers to optimize multi-stage AI systems, and his algorithms are used for automatic AI prompt optimization at Meta, Google, Dropbox, Amazon, and other organizations.\n\nCourse website: https://cs329z.stanford.edu/\n\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 10/21/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #AgenticAI #Stanford",
+    "choice": [
+      "Michael Ryan",
+      "Course",
+      "Agent",
+      9,
+      "Optimizing agent prompts and weights with GEPA and GRPO."
+    ],
+    "source": "https://www.youtube.com/watch?v=e_m99aR7_3Q",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "HbgZFwWj4vY",
+    "title": "What Data Do AI Agents Need? | Stanford CS329Z Lecture 10 with John Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-24",
+    "durationSeconds": 5077,
+    "views": 22720,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhere does the training data for AI agents come from? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-agent, explains what data agents need (traces, demonstrations, and feedback), data for optimization vs. evaluation, data flywheels, and why agents need environments and not just web text. He covers the difference between trajectories and environments, how to verify agent work, and strategies for collecting agent data: human demonstrations, mining the web, synthetic data generation (LLM-synthesized trajectories and tasks like SWE-smith and R2E-Gym), simulated users, and collecting data from human-agent interaction. He also covers pitfalls like reward hacking and overfitting.\n\nKey questions answered in this lecture:\nQ: Why do AI agents need environments if the web already has the knowledge?\nA: The internet is like a textbook and an environment is the lab. Pretraining on code teaches what code looks like, not how to run it, read the output, and iterate.\n\nQ: What is the difference between an agent trajectory and an environment?\nA: A trajectory is a log of thought-action-observation steps used for supervised fine-tuning. An environment has a task, an action space, and verification, and is used for reinforcement learning.\n\nQ: How is training data for AI agents collected?\nA: Five main ways: human demonstrations, mining web artifacts like GitHub PRs and tutorials, LLM-synthesized trajectories, synthesized tasks, and simulated users or environments.\n\nQ: How does SWE-smith create software engineering training tasks?\nA: Instead of mining scarce real PRs, it takes a working repository and deliberately introduces bugs so tests fail reliably, scaling to 50,000 tasks.\n\nQ: What goes wrong when you train agents on this data?\nA: Reward hacking (like checking out the future fixed commit), benchmark memorization, overfitting to a single harness, and degradation from too much SFT data.\n\nChapters:\n0:00 Introduction & roadmap\n4:28 Why data matters: labs & data vendors\n7:04 Recap: pretraining, SFT & RL data\n8:59 Why agents need environments\n14:45 Trajectories vs. environments\n18:37 Verification: tests, rubrics, preferences\n25:27 Five data strategies & human demonstrations\n37:20 Mining the web: SWE-bench, tutorials, video\n54:33 Synthesizing trajectories with LLMs\n1:04:58 Synthesizing tasks: SWE-smith & R2E-Gym\n1:12:30 Simulated users & LLM-as-environment\n1:15:48 Pitfalls: reward hacking & overfitting\n1:23:54 Summary\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Shankar, “Data Flywheels for LLM Applications” (2024)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 10/28/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #TrainingData #Stanford",
+    "choice": [
+      "John Yang",
+      "Course",
+      "Agent",
+      10,
+      "Sources of training data for agents."
+    ],
+    "source": "https://www.youtube.com/watch?v=HbgZFwWj4vY",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "y2cwbmOy12U",
+    "title": "Better Data for AI Agents: Data Selection & Quality | Stanford CS329Z Lecture 11 with John Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-25",
+    "durationSeconds": 4497,
+    "views": 19248,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nYou have millions of agent trajectories. Which ones should you train on? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-smith, explains how to find maximally informative data: filtering and selection strategies for validity and learnability, tiny-but-targeted benchmarks, annotation practices (including how SWE-bench Verified was built), quality assessment and automated checks for coding tasks, curricula for reinforcement learning, building datasets from agent traces (including failed trajectories), and when less but better data beats more data.\n\nKey questions answered in this lecture:\nQ: Should you fine-tune agents only on successful trajectories?\nA: No. Keeping only successes biases data toward what the teacher model can already solve. Failed trajectories, labeled or corrected, improve results.\n\nQ: What makes a reinforcement learning task learnable?\nA: The model should succeed sometimes but not always (for example, 1 to 7 times out of 8 rollouts), so there is a useful learning signal. Re-filter as the model improves.\n\nQ: How was SWE-bench Verified created?\nA: Professional developers annotated about 1,700 SWE-bench tasks for problems like underspecified issues and unfair tests, and the curated result is 500 tasks.\n\nQ: How do you automatically filter coding tasks?\nA: Run the reference solution several times to remove flaky tests, confirm the starting state fails, flag hard-coded expectations, and use an LLM monitor to catch leakage and reward hacking.\n\nQ: Is more data or better data better for agents?\nA: “More better data” is best, but under a fixed compute budget or for a specialist agent, a small curated dataset can match a much larger one.\n\nChapters:\n0:00 Introduction & recap\n5:30 Millions of trajectories: which to keep?\n8:13 The funnel: valid, learnable, selected\n14:33 How SWE-bench Verified was built\n21:53 Automating quality checks: APIGen\n25:07 Filtering coding tasks: flaky tests & leakage\n30:40 Learnable tasks: RL signal & curricula\n39:17 Self-evolving curricula: WebRL\n42:02 Q&A: filtering & contamination\n49:19 Selecting SFT trajectories\n57:29 Masking low-quality actions\n1:01:28 Learning from failed trajectories\n1:06:19 More data vs. better data\n1:12:54 Summary & what's next: evaluation\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Yang et al., “SWE-smith: Scaling Data for Software Engineering Agents,” NeurIPS Datasets & Benchmarks (2025)\n- Shankar et al., “Who Validates the Validators? Aligning LLM-Assisted Evaluation with Human Preferences,” UIST (2024)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/2/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #TrainingData #Stanford",
+    "choice": [
+      "John Yang",
+      "Course",
+      "Agent",
+      11,
+      "Data selection and quality for agent training."
+    ],
+    "source": "https://www.youtube.com/watch?v=y2cwbmOy12U",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "_iVIugwpiUI",
+    "title": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-26",
+    "durationSeconds": 4871,
+    "views": 18687,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhy are AI agents so hard to evaluate, and what makes a benchmark trustworthy? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench, introduces a 4-tuple framework for agent evaluation (request, environment, stopping criteria, and scorer), how to design each component, the properties of good benchmarks, realistic scaffolding, and the dimensions of agent reliability.\n\nKey questions answered in this lecture:\nQ: Why is it hard to evaluate AI agents?\nA: A model can be overfit to one benchmark and still behave poorly in use. Scores also depend on protocol choices like the harness, turn or cost limits, and temperature, which must be held constant to compare models fairly.\n\nQ: How is an AI agent benchmark structured?\nA: John splits a benchmark into task formulation (the problem statement, environment, and verification) and an evaluation protocol (the harness, number of attempts, how the agent signals it is done, and model settings).\n\nQ: What makes a good AI agent benchmark?\nA: It should be challenging, discriminative, realistic, easy to run, easy to verify, interpretable, and durable. John notes a tension: making tasks harder can make them less natural.\n\nQ: Does the agent harness change benchmark scores?\nA: Yes. Benchmark designers decide whether to require one harness, such as mini-SWE-agent, or allow others, and the same model can score differently depending on the harness.\n\nQ: How do benchmark builders prevent data contamination?\nA: John describes three approaches: a private test split (SWE-bench Pro), freshly human-written tasks (DeepSWE), and a regularly refreshed set of new issues (SWE-bench Live, LiveCodeBench). Each delays contamination rather than ending it.\n\nQ: Why use competitive or Elo-based benchmarks instead of static test sets?\nA: Competitive benchmarks saturate less easily because a model's score depends on its opponents. Static sets become regression tests once models master them. CodeClash applies this idea to agentic coding.\n\nChapters:\n0:00 Introduction: Measuring Agent Progress\n2:39 From Next-Token Prediction to NLP Benchmarks\n10:57 Exam Benchmarks: MMLU to Humanity's Last Exam\n16:52 Chat and Safety Benchmarks: Chatbot Arena\n25:53 Q&A: Responding to Poor Benchmark Results\n27:25 Why Benchmarks Matter and Benchmark Overfitting\n31:15 Q&A: How Models Overfit to Benchmarks\n33:41 Agent Benchmarks: Task Formulation and Protocol\n39:33 Designing Tasks, Environments, and Verification\n45:33 Q&A: Harnesses, Scaffolds, and Reward Hacking\n49:29 Evaluation Protocol: Attempts, Stopping, Budgets\n51:50 Case Studies: Text Games, Web Agents, τ-bench\n1:02:34 Case Studies: Terminal-Bench, OSWorld, CodeClash\n1:10:42 Properties of a Good Agent Benchmark\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Zhu et al., “Establishing Best Practices for Building Rigorous Agentic Benchmarks” (2025)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/4/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #AIEvals #Stanford",
+    "choice": [
+      "John Yang",
+      "Course",
+      "Agent",
+      12,
+      "Benchmark design for agent evaluation."
+    ],
+    "source": "https://www.youtube.com/watch?v=_iVIugwpiUI",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "J61-q-mk9y0",
+    "title": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-28",
+    "durationSeconds": 4802,
+    "views": 17869,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nCan you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases, pairwise vs. pointwise evaluation, measuring non-determinism with pass@k vs. pass^k, evaluation harness design, and Anthropic's 8-step roadmap for agent evals.\n\nQuestions this lecture covers:\n- What is LLM-as-a-judge?\n- What biases do LLM judges have?\n- Should you use pairwise or pointwise evaluation?\n- What is the difference between pass@k and pass^k?\n\nChapters:\n\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Grace et al., “Demystifying Evals for AI Agents,” Anthropic (2026)\n- Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” NeurIPS (2023)\n- Ryan et al., “AutoMetrics: Approximate Human Judgements with Automatically Generated Evaluators,” ICLR (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/11/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AIAgents #LLMasJudge #AIEvals",
+    "choice": [
+      "John Yang",
+      "Course",
+      "Agent",
+      13,
+      "Design and reliability of LLM-based graders."
+    ],
+    "source": "https://www.youtube.com/watch?v=J61-q-mk9y0",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "uoSynlTDyMs",
+    "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-20",
+    "durationSeconds": 6299,
+    "views": 47513,
+    "playability": "OK",
+    "description": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:06:11 Human ratings\n00:08:53 Cohen’s kappa\n00:14:41 Rule-based metrics\n00:17:14 Pass@k\n00:28:55 BLEU, METEOR ROUGE\n00:33:48 LLM-as-a-Judge\n00:38:17 Prompt hillclimbing\n00:41:46 Structured outputs\n00:44:27 Position, verbosity, self-enhancement bias\n00:53:34 Agent evaluation\n01:12:32 Benchmarks with Artificial Analysis\n01:24:05 Benchmaxxing\n01:34:05 Pareto frontier\n01:42:40 Best practices\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&si=HF2tNywj7nXIQq8X",
+    "choice": [
+      "Stanford CME295 course staff",
+      "Course",
+      "Agent",
+      7,
+      "Graduate lecture on LLM evaluation."
+    ],
+    "source": "https://www.youtube.com/watch?v=uoSynlTDyMs",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "aDHf1r6ZZRA",
+    "title": "Andrew Ng on Building AI Agents | Stanford CS329Z Fireside Chat with Andrew Ng & Diyi Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-27",
+    "durationSeconds": 4250,
+    "views": 58710,
+    "playability": "OK",
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nAndrew Ng, founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford, joins Stanford professor Diyi Yang for a fireside chat in Stanford CS329Z: Engineering AI Agents.\n\nKey questions answered in this fireside chat:\nQ: What separates strong AI agent-building teams from weaker ones, according to Andrew Ng?\nA: A disciplined error analysis and evals-driven development process, plus knowing when to move from quick prototyping to rigorous golden-set and regression testing.\n\nQ: Does Andrew Ng think AI chatbots are good for learning?\nA: Not as currently built. He says chatbots were designed to get work done rather than to help people learn, and that cognitive offloading can hurt learning, citing research showing lower exam scores.\n\nQ: What will humans still do better than AI?\nA: Judgment tasks with no single right answer, such as architecture choices, product priorities, and hiring timing. He says the gap between AI performance on verifiable tasks and on judgment tasks is larger than most people realize.\n\nQ: Does Andrew Ng still write or review code by hand?\nA: Mostly not. He relies on rigorous testing, guardrails, and sandboxing instead. Human review still makes sense for small amounts of high-stakes code, but at scale it becomes a bottleneck.\n\nQ: Will open-weight AI models survive?\nA: He is confident they will, and sees overly restrictive regulation as the biggest risk to them.\n\nQ: Will the AI knowledge gap between early adopters and everyone else last?\nA: He expects technical knowledge to spread quickly. The lasting gap will be in implementing AI inside industries and reorganizing teams to be AI-native, which he expects to take about a decade.\n\nChapters:\n0:00 Introduction\n0:24 Error Analysis, Evals, and Rapid Prototyping\n4:52 Where Agents Fail: Harnesses and Sandboxing\n8:56 Is Building Agents an Elegant Process?\n14:21 Human Advantage: Verifiable vs. Judgment Tasks\n20:28 AI Chatbots, Learning, and Judgment\n28:34 Should Engineers Still Write and Review Code?\n41:29 Concise Code and Token Incentives\n43:36 Academic Research vs. Frontier Lab Resources\n47:29 Audience Q&A: Open-Weight Models and Regulation\n49:40 Audience Q&A: AI Knowledge Gaps in the Workforce\n57:43 Audience Q&A: AI Anxiety and Advice for Scientists\n1:01:16 Audience Q&A: Will Humans Stop Writing Code?\n1:07:47 Audience Q&A: AI in Education\n\nAbout the speakers:\nAndrew Ng is the founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford University.\n\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/9/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AndrewNg #AgenticAI #Stanford",
+    "choice": [
+      "Andrew Ng; Diyi Yang",
+      "Interview",
+      "Agent",
+      0,
+      "Stanford fireside chat on building AI agents."
+    ],
+    "source": "https://www.youtube.com/watch?v=aDHf1r6ZZRA",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "6_ZwAPNCbs8",
+    "title": "Homanga Bharadhwaj - Understanding and Predicting Human Behavior for Dexterous Manipulation",
+    "channel": "Montreal Robotics",
+    "publishedAt": "2026-11-19",
+    "durationSeconds": 3530,
+    "views": 413,
+    "playability": "OK",
+    "description": "Homanga Bharadhwaj (Assistant Professor at Johns Hopkins University) gives the talk \"Understanding and Predicting Human Behavior for Dexterous Manipulation\" at the Mila Robot Learning Seminar (Fall 2026). Recorded on Thursday, November 19, 2026, 11:00 ET.\n\nAll talks & schedule: https://montrealrobotics.ca/robotlearningseries/fall2026/\nSpeaker's website: https://homangab.github.io/\n\nAbstract: Humans learn by observing others and interacting with the world. Studying everyday behavior offers a window into how we perceive our surroundings, anticipate what comes next, and decide how to act. In this talk, I will present a research program that combines multimodal sensing and predictive modeling to understand human intelligence and develop robot intelligence. I will discuss how we model human goals, movements, and interactions, and how these models can guide dexterous robot manipulation in the wild.\n\nBio: Homanga Bharadhwaj is an Assistant Professor of Computer Science and Robotics at Johns Hopkins University. He obtained his PhD from Carnegie Mellon in 2025, and before that an MSc from the University of Toronto, and a BTech from IIT Kanpur. Homanga was named a Future Leader in Robotics and AI by the University of Maryland in 2025, and his research has received a Best Dissertation Honorable Mention at CMU Robotics Institute, the Best Robot Manipulation Paper Finalist at ICRA '24, the Best Conference Paper Award at ICRA '24, and the Outstanding Presentation award at NeurIPS '23 Robot Learning Workshop.",
+    "choice": [
+      "Homanga Bharadhwaj",
+      "Talk",
+      "Robotics",
+      0,
+      "Mila seminar on multimodal sensing, predicting human behavior and dexterous robot manipulation."
+    ],
+    "source": "https://www.youtube.com/watch?v=6_ZwAPNCbs8",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "wrfbI5eyLAI",
+    "title": "1,000 Claude Agents Formalized Fermat's Last Theorem — Lance Martin, Anthropic",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-11-25",
+    "durationSeconds": 1123,
+    "views": 27499,
+    "playability": "OK",
+    "description": "A team of 1,000 Claude agents formalized Fermat's Last Theorem in Lean over about 30 hours, using nothing but Git and a database, with no domain-specific harness and no human steering on the solution. Lance Martin shows how the lead agent built its own coordination tables and how the team reassigned itself as the work progressed. Then he turns to memory: why stronger models know what to write down, how Claude's Pokemon memory got tighter from Sonnet 3.7 to Fable 5, and how \"dreaming\" over transcripts fixes poisoned memories and builds better wikis.\n\nSpeaker info:\n- https://x.com/RLanceMartin\n- https://www.anthropic.com\n\nTimestamps:\n0:00 - Fermat's Last Theorem\n0:57 - Formalizing the proof in Lean\n2:27 - 1,000 agents, no domain harness\n3:57 - The lead agent builds its own tables\n5:27 - Agents reassign themselves over 30 hours\n7:01 - Memory: understood backwards, lived forwards\n8:31 - Daily memory vs long-term knowledge\n9:16 - Stronger models use memory better\n10:46 - Pokemon memory: Sonnet 3.7 vs Fable 5\n12:16 - Dreaming over transcripts and notes\n13:46 - Dreaming fixes a poisoned memory\n15:16 - Building a company wiki\n17:35 - Dreaming fills the gaps",
+    "choice": [
+      "Lance Martin",
+      "Talk",
+      "Agent",
+      0,
+      "Anthropic presentation on coordinating agents for Lean formalization. The theorem, scale and timing claims are presenter claims, not independently reproduced."
+    ],
+    "source": "https://www.youtube.com/watch?v=wrfbI5eyLAI",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "TvsF67C2F54",
+    "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-11-24",
+    "durationSeconds": 1349,
+    "views": 55261,
+    "playability": "OK",
+    "description": "Jarred Sumner, creator of Bun, recently merged a PR of several million lines that adds an ahead-of-time compiler to Bun, the runtime behind Claude Code. It went through five rewrites in about a month, and the result uses about 4x less memory and starts about 2x faster. He explains why the team made JavaScript faster instead of rewriting Claude Code in Rust, why tests that predate the project are what make agent-written code trustworthy, and what he actually does all day while 140 agents write code.\n\nSpeaker info:\n- https://x.com/jarredsumner\n- https://bun.sh\n\nTimestamps:\n0:00 - A multi-million-line PR for Bun\n1:42 - Five rewrites in a month\n2:27 - Testing decides the approach\n3:57 - Why not rewrite Claude Code in Rust\n4:42 - 4x less memory, 2x faster startup\n6:12 - Types as predictions\n6:57 - Tests that predate the project\n8:27 - Three versions that must agree\n9:12 - Write in batches, then fix\n10:46 - When the code was slop\n12:21 - 140 agents at once\n13:06 - Build times and the fifth rewrite\n15:21 - Long-lived subagents\n16:51 - Hourly scorecards and fuzzing\n19:06 - What you actually do all day\n20:36 - Lessons for large agent projects",
+    "choice": [
+      "Jarred Sumner",
+      "Talk",
+      "Agent",
+      0,
+      "Anthropic engineering presentation on agent-assisted development and review of a Bun compiler. Scale and performance are presenter claims."
+    ],
+    "source": "https://www.youtube.com/watch?v=TvsF67C2F54",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "438fSpJ-FjE",
+    "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-11-29",
+    "durationSeconds": 1596,
+    "views": 27785,
+    "playability": "OK",
+    "description": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL.\n\nSpeaker info:\n- https://www.frank-coyle.ai/\n- https://dev.to/frank_coyle_969c2658e185c\n- https://www.codesupreme.ai/\n\nTimestamps:\n0:00 - Introduction\n1:45 - Agentic AI meets ontologies\n3:23 - Why language models need guardrails\n5:41 - Loops and computability\n7:27 - Inside an agent tool loop\n9:09 - Where guardrails fit\n11:31 - Claude Code hooks\n13:27 - Defining terms before building an ontology\n16:21 - Reusing existing ontologies\n18:33 - OntoExplorer\n20:28 - RDFS and OWL reasoning\n24:16 - Validation, policy and provenance",
+    "choice": [
+      "Frank Coyle",
+      "Talk",
+      "Agent",
+      0,
+      "Using ontology constraints before and after agent tool execution."
+    ],
+    "source": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "DQwcuXgAIA0",
+    "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-11-28",
+    "durationSeconds": 704,
+    "views": 11781,
+    "playability": "OK",
+    "description": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no questions answered by Jev. In shadow mode across 37,000 decisions it caught twice as many failed tools, running 10x faster and 40x cheaper.\n\nSpeaker info:\n- https://www.zoominfo.com\n\nTimestamps:\n0:00 - An email that was never sent\n1:42 - Agent Teams at ZoomInfo\n3:12 - One judge for every kind of job\n3:57 - The judge was right 65% of the time\n4:46 - The story vs the receipts\n5:31 - Small yes-or-no questions instead\n7:01 - Seven questions in one call\n7:46 - Thresholds and an LLM fallback\n8:31 - Shadow mode: 37,000 decisions\n9:16 - 10x faster, 40x cheaper\n10:01 - Post-condition checks\n10:50 - What you can do today",
+    "choice": [
+      "Brian Kennedy",
+      "Talk",
+      "Agent",
+      0,
+      "ZoomInfo case study on failure modes of LLM judges auditing production agent actions."
+    ],
+    "source": "https://www.youtube.com/watch?v=DQwcuXgAIA0",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "AekKS44xBhI",
+    "title": "What Are Subagents? Explained in 4 Minutes",
+    "channel": "LangChain",
+    "publishedAt": "2026-11-25",
+    "durationSeconds": 228,
+    "views": 8171,
+    "playability": "OK",
+    "description": "Jess Weng, Education Engineer at LangChain, explains subagents in Deep Agents, LangChain's open-source agent harness. A subagent takes one task from the main agent, does the messy work in its own fresh context window, and sends back only the result, so the main agent's context stays focused on the big picture. She also shows how subagents run in parallel or in the background, and how offloading and summarization keep each subagent's own context lean.\n\nChapters:\n0:00 Why long tasks overload an agent's context window\n0:22 What is a subagent in Deep Agents\n1:07 Running subagents in parallel\n1:34 Async and specialist subagents\n2:05 Subagents in a sandbox\n2:29 Keeping a subagent's context lean\n3:10 When not to use subagents\n3:23 How to add your own subagent\n\nResources:\n→ Introduction to Deep Agents (free course): https://academy.langchain.com/courses/foundation-introduction-to-deepagents/\n→ Subagents in the Deep Agents docs: https://docs.langchain.com/oss/python/deepagents/subagents\n→ Deep Agents on GitHub: https://github.com/langchain-ai/deepagents",
+    "choice": [
+      "Jess Weng",
+      "Course",
+      "Agent",
+      0,
+      "Short LangChain tutorial on subagents, context isolation and returning results."
+    ],
+    "source": "https://www.youtube.com/watch?v=AekKS44xBhI",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "8cGfJOU3AlQ",
+    "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
+    "channel": "Latent Space",
+    "publishedAt": "2026-11-16",
+    "durationSeconds": 5903,
+    "views": 10024,
+    "playability": "OK",
+    "description": "A camera moves around a person. Halfway around, the model has to draw the back of a head it has never seen. How much can it learn about that missing view just by watching video? That’s the question we put to Andreas Blattmann and Dustin Podell of Black Forest Labs.\n\nTheir answer runs through FLUX 3. BFL trained one backbone on images, video and audio. The guests explain what each adds, how they decide which parts of denoising deserve the most compute, and why a detail that looks great in a still can flicker from frame to frame. We also get into the case for autoregression and where they think diffusion still has an edge.\n\nThere’s personal history here. Stable Diffusion is why Dustin left his software job and why swyx started Latent Space. They revisit the first FLUX training run in a French chalet, the photo experiment behind FLUX Kontext, and some of the things people actually use these models for, from restoring old family photos to generating a clip with synchronized sound.\n\nThis episode is sponsored by Deepgram. Deepgram is the voice AI infrastructure behind natural conversation—bringing speech-to-text, text-to-speech, voice-focused LLMs, and agents to teams building with voice AI. https://deepgram.com/?utm_source=latent-space&utm_medium=sponsored-podcast&utm_campaign=fy26_q4_brand_campaign&utm_term=latent-space&utm_content=host-read-youtube \n\nChapters\n0:00 Host introduction\n3:39 Cold open\n4:23 Black Forest roots\n9:23 Dustin’s path\n17:04 Visual intelligence\n27:38 Inside SDXL\n33:59 Learning motion\n39:57 Flow matching\n46:57 Starting BFL\n50:36 Deepgram sponsor break\n51:43 Early use cases for FLUX\n54:58 Editing with Kontext\n1:03:15 Training data\n1:07:32 Testing an edit\n1:13:12 Autoregression\n1:20:50 World action models\n1:30:08 Robotics in 2027\n1:32:16 Who uses FLUX?\n\nShow notes\n• BFL’s account of why it trained FLUX 3 across images, video and audio — https://bfl.ai/blog/flux-3\n• Watch FLUX 3 generate video with synchronized sound — https://bfl.ai/blog/flux-3-video\n• Try the night-to-day image edit mentioned in the episode — https://bfl.ai/models/flux-kontext\n• Andreas Blattmann co-created Stable Diffusion and co-invented latent diffusion — https://raais.co/speakers-2025-andreas-blattmann-black-forest-labs\n• Dustin Podell led FLUX Kontext and was lead author of SDXL — https://dustinpodell.com/about/\n• The first Latent Space essay, written after the Stable Diffusion release — https://latent.space/p/multiverse-not-metaverse/\n\nSponsorship and business inquiries: business@latent.space",
+    "choice": [
+      "Andreas Blattmann; Dustin Podell",
+      "Interview",
+      "Vision",
+      0,
+      "Black Forest Labs discussion of visual intelligence, unseen views and learning from video."
+    ],
+    "source": "https://www.youtube.com/watch?v=8cGfJOU3AlQ",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "qjPcaZf_plo",
+    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "channel": "Latent Space",
+    "publishedAt": "2026-11-26",
+    "durationSeconds": 4343,
+    "views": 5865,
+    "playability": "OK",
+    "description": "Almost half the agent work on Clay now happens in tools like Claude Code, not their own agent.\n\nSwyx and I sat down with Jeff Barg (Head of AI at Clay) to talk about what that means for a SaaS company. Clay went from agents filling out spreadsheet cells to a coding agent that builds entire GTM workflows, which raises the question: if customers are happy driving Clay from Claude Code, why build your own agent at all? His answer is that they want to meet their customers where they are.\n\nA few things surprised us during this conversation. Clay's lead-qualification evals have been saturated for about a year, so frontier models now only matter higher up the stack. Jeff ran the math on scoring all 40M companies in their dataset for customer fit, and it comes out to about $1,500 total. They don’t want their own agent to be markedly better than Clay + Claude Code, and usage is already close to 50/50 between Clay's agent and outside harnesses. And OpenAI pulled their ChatGPT Apps launch two days out, after they put 25% of the engineering team on it for a month, then changed their minds a few days later.\n\nWe also got into when post-training actually makes sense (Jeff's bar: $10-100M in inference spend), why Clay's agent infra is hand-rolled on BullMQ, and why agents still can't debug their own traces.\n\nClay: https://www.clay.com\n\nFollow us on X (formerly Twitter): www.x.com/realbasilchatha , www.x.com/swyx , www.x.com/latentspacepod\n\nSponsorship and business inquiries: business@latent.space\n\nTimestamps\n0:00 Intro\n0:55 Meet Jeff Barg, Head of AI at Clay\n3:27 What a GTM engineer actually is\n8:21 Selling Avenue to Clay at 5 people\n16:10 An AI-forward company with zero people on AI\n18:45 Claygents vs. Sculptor\n24:49 Why Clay rebuilt its agent around a coding agent\n27:48 When post-training and open-weight models pay off\n30:35 Qualifying every company in the world for $1,500\n32:40 Where you still need frontier intelligence\n34:16 Why users hate the model selector\n37:09 How Clay evals its agent\n42:15 No Temporal, no LangGraph: Clay's hand-rolled stack\n45:44 What broke when agents scaled\n48:26 Why Clay's agent shouldn't beat Clay + Claude Code\n54:26 OpenAI cancelled Clay's launch two days out\n1:00:11 Workflows: from user backlash to agent-built\n1:09:59 Why agents still can't debug their own traces",
+    "choice": [
+      "Jeff Barg",
+      "Interview",
+      "Agent",
+      0,
+      "Clay engineering interview on designing GTM agents and agent-facing workflows."
+    ],
+    "source": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "FE8To1gW1Jw",
+    "title": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
+    "channel": "Latent Space",
+    "publishedAt": "2026-11-29",
+    "durationSeconds": 1592,
+    "views": 23,
+    "playability": "OK",
+    "description": "Divyansh Agrawal compiled a RISC-V CPU into Qwen. Vixhal Baraiya built a filesystem in the weights. BabyAGI creator Yohei Nakajima saw those two projects and tried to put an agent loop in there too.\n\nWe walk through the BabyAGI Inside demo, where Qwen writes a task list and works through (2 + 3) × 4 one step at a time. A controller compiled into the model advances the list and stops the run after a fixed number of steps. Then Yohei shows how Untapped Capital turned years of meeting notes into a playbook that works across coding agents.\n\n• How Yohei used agents for venture sourcing before ChatGPT\n• How Qwenputer runs a RISC-V CPU inside Qwen’s weights\n• From a compiled CPU to a filesystem Qwen can read and write\n• The experiment that changed Yohei’s mind about external agent harnesses\n• How a 2B model works through an arithmetic problem and emits HALT\n• How ActiveGraph lets Yohei replay his research runs\n• How Untapped Capital rebuilt its company playbook from meeting notes\n• Why a repo-based playbook lets Untapped switch between coding agents\n\nRecorded November 5, 2026. The market discussion reflects what was known that day. In Yohei’s later 4B sweep, all 32 compiled runs passed the system checks and 28 solved the task. Plain Qwen solved 29 under the same token budget and took about a quarter of the time.\n\nShow notes\n• Qwenputer by Divyansh Agrawal: https://divagr.com/blog/qwenputer\n• qwenFS by Vixhal Baraiya: https://github.com/vixhal-baraiya/qwenFS\n• BabyAGI Inside and the follow-up results: https://github.com/yoheinakajima/babyagi-inside\n• ActiveGraph and The Log Is the Agent: https://arxiv.org/abs/2605.21997\n• Untapped Capital: https://untapped.vc/\n\nChapters\n0:00 Yohei Nakajima and Untapped Capital\n0:38 Anthropic’s IPO and seed investing\n6:55 Qwenputer and the CPU inside Qwen\n8:27 qwenFS and the idea for BabyAGI Inside\n10:39 The compiled controller and task ledger\n12:13 What the 2B experiment proved\n13:59 Memory inside the model\n15:46 Training and extending compiled loops\n18:23 ActiveGraph and replayable research\n20:18 Untapped Capital’s reversed playbook\n22:28 What Yohei is building and investing in\n24:44 How Yohei meets founders\n\nSponsorship and business inquiries: business@latent.space",
+    "choice": [
+      "Yohei Nakajima",
+      "Interview",
+      "Agent",
+      0,
+      "Exploratory Qwenputer and BabyAGI Inside discussion. Demonstration claims are not independently reproduced."
+    ],
+    "source": "https://www.youtube.com/watch?v=FE8To1gW1Jw",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "BV11B1TzbE7J",
+    "title": "VI视觉世界模型专刊研讨会（中国图像图形学会CSIG）",
+    "channel": "AI开讲啦",
+    "publishedAt": "2026-11-28",
+    "durationSeconds": 10059,
+    "views": 130,
+    "description": "【编码】20261128A01\n【入群】 +V：SSMartech索取直播解读，交流最新直播回放。\n【免责】公益传播! 版权归主办方和主讲人，侵权私信UP即删。",
+    "pages": [
+      [
+        1,
+        "VI视觉世界模型专刊研讨会（中国图像图形学会CSIG）",
+        10059
+      ]
+    ],
+    "choice": [
+      "CSIG workshop speakers",
+      "Talk",
+      "World Model",
+      0,
+      "Community mirror of the CSIG visual world models special-issue workshop. Individual speakers were not identified in accessible metadata.",
+      "Visual World Models Special-Issue Workshop (CSIG)",
+      "AI Lecture Hub"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV11B1TzbE7J",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "BV1Em1jz5Eq1",
+    "title": "3D视觉快速入门：3D相机中的坐标系有哪些？P4",
+    "channel": "智造前线冯工",
+    "publishedAt": "2026-11-29",
+    "durationSeconds": 910,
+    "views": 150,
+    "description": "本期讲3D相机内部多坐标系如何统一。3D相机里常见RGB/灰度相机坐标系和深度图坐标系：深度图到RGB图通常有出厂外参转换，RGB到深度则是逆变换。实际应用中，我们在RGB图上通过深度学习或传统算法拿到目标像素点后，先转换到深度图坐标系，再通过内参反投影得到相机坐标系下的XYZ，最后结合手眼标定引导机械臂抓取。视频总结两条核心逻辑：一是RGB检测点→深度图→反投影→三维坐标；二是深度图→反投影→点云图。适合做3D引导抓取、拆码垛、无序抓取和手眼标定的同学。\n章节节点及建议：\n多传感器3D相机：双目+RGB\nRGB坐标系与深度图坐标系\n深度图到RGB的4×4转换与逆变换\nRGB检测点如何转到深度图\n深度图反投影得到XYZ\n点云图生成逻辑\n手眼标定与抓取链路\n两条核心转换逻辑总结",
+    "pages": [
+      [
+        1,
+        "3D视觉快速入门：3D相机中的坐标系有哪些？P4",
+        910
+      ]
+    ],
+    "choice": [
+      "Feng (Smart Manufacturing Frontline)",
+      "Course",
+      "Vision",
+      4,
+      "Creator tutorial on RGB-depth coordinate transforms, backprojection and hand-eye calibration. Only lesson 4 is collected.",
+      "3D Vision Quick Start 4: Coordinate Frames in a 3D Camera",
+      "Smart Manufacturing Frontline"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Em1jz5Eq1",
+    "checkedOn": "2026-11-29"
+  },
+  {
+    "videoId": "BV1rQ1uztE35",
+    "title": "【计算机视觉 104/144】相机姿态恢复与三角化：第一批 3D 点诞生",
+    "channel": "EspressoOcean",
+    "publishedAt": "2026-11-28",
+    "durationSeconds": 663,
+    "views": 25,
+    "description": "📘 本集：相机姿态恢复与三角化：第一批 3D 点诞生\n📖 对应原书：§11.2：外参标定/P3P/PnP、DLT 六对点/12 未知量、RQ 分解、已知 K 三点解、bas-relief、重投影/鲁棒核、链式变换、AR/位置识别（p.693–703）\n⏱ 本集时长：11分03秒\n\n《计算机视觉：从像素到三维重建》全 144 集，以 Szeliski《Computer Vision: Algorithms and Applications（第 2 版）》为底本：宣传片 1 集 + 数学工具箱 8 集 + 正课 135 集。概念、公式、代码和数值实验都讲透；每集配讲义、幻灯片、字幕与可复现实操脚本，零基础也能跟。\n\n📚 课程资料（讲义/幻灯片/代码）：https://github.com/Linwei-Chen/szeliski-cv-course\n📺 全 144 集合集（按顺序学）：https://space.bilibili.com/54401970/channel/collectiondetail?sid=9510150",
+    "pages": [
+      [
+        1,
+        "【计算机视觉 104/144】相机姿态恢复与三角化：第一批 3D 点诞生",
+        663
+      ]
+    ],
+    "choice": [
+      "EspressoOcean",
+      "Course",
+      "Vision",
+      104,
+      "Creator lesson based on Szeliski: camera pose recovery, triangulation and reprojection. Only lesson 104 is collected; not the complete course.",
+      "Computer Vision 104: Camera Pose Recovery and Triangulation",
+      "EspressoOcean"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rQ1uztE35",
+    "checkedOn": "2026-11-29"
+  }
+]

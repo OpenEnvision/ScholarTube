@@ -1,0 +1,83 @@
+{
+  "updatedOn": "2026-11-29",
+  "uploadWindow": [
+    "2026-11-23",
+    "2026-11-29"
+  ],
+  "baseCount": 1608,
+  "addedCount": 21,
+  "newTotal": 1629,
+  "removedCount": 0,
+  "addedIds": [
+    "ST-1634",
+    "ST-1635",
+    "ST-1636",
+    "ST-1637",
+    "ST-1638",
+    "ST-1639",
+    "ST-1640",
+    "ST-1641",
+    "ST-1642",
+    "ST-1643",
+    "ST-1644",
+    "ST-1645",
+    "ST-1646",
+    "ST-1647",
+    "ST-1648",
+    "ST-1649",
+    "ST-1650",
+    "ST-1651",
+    "ST-1652",
+    "ST-1653",
+    "ST-1654"
+  ],
+  "addedPlatforms": {
+    "YouTube": 18,
+    "Bilibili": 3
+  },
+  "addedSections": {
+    "Course": 11,
+    "Interview": 4,
+    "Talk": 6
+  },
+  "addedFocusAreas": {
+    "Agent": 16,
+    "Robotics": 1,
+    "Vision": 3,
+    "World Model": 1
+  },
+  "backfills": [
+    {
+      "id": "ST-1634",
+      "publishedAt": "2026-11-15",
+      "title": "How AI Agent Memory Works: MemGPT & Memory Types | Stanford CS329Z Lecture 7 with Michael Ryan"
+    },
+    {
+      "id": "ST-1635",
+      "publishedAt": "2026-11-16",
+      "title": "Multi-Agent Systems: When More Agents Help or Hurt | Stanford CS329Z Lecture 8 with Michael Ryan"
+    },
+    {
+      "id": "ST-1636",
+      "publishedAt": "2026-11-17",
+      "title": "Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) | Stanford CS329Z Lecture 9 with Michael Ryan"
+    },
+    {
+      "id": "ST-1641",
+      "publishedAt": "2026-11-20",
+      "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 7 - LLM Evaluation"
+    },
+    {
+      "id": "ST-1643",
+      "publishedAt": "2026-11-19",
+      "title": "Homanga Bharadhwaj - Understanding and Predicting Human Behavior for Dexterous Manipulation"
+    },
+    {
+      "id": "ST-1649",
+      "publishedAt": "2026-11-16",
+      "title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs"
+    }
+  ],
+  "verification": "Primary YouTube watch-page and Bilibili detail metadata checked. Playback and subtitles not tested. Andrea Tagliasacchi seminar excluded: watch metadata unavailable.",
+  "seriesPolicy": "CS329Z lectures 7–13 extend existing series 1–6; fireside chat remains an interview. CME295 lecture 7 extends its existing 2026 series. Partial Bilibili course series explicitly labeled."
+}
