@@ -1,0 +1,368 @@
+[
+  {
+    "videoId": "svGRZtwuUs4",
+    "title": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-01",
+    "durationSeconds": 4630,
+    "views": 25013,
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhat can go wrong when AI agents get access to your tools and data? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang covers the privacy risks of tool access, prompt injection (including indirect injection), red-teaming, sandboxing and permission models, output guardrails, responsible deployment, and human-in-the-loop design patterns.\n\nKey questions answered in this lecture:\nQ: What is indirect prompt injection in AI agents?\nA: The agent reads untrusted content an attacker controls, such as a web page or email. Because the model sees everything as text in one context, it can't reliably tell the user's instructions from injected ones.\n\nQ: How should AI agents be designed to resist prompt injection?\nA: Diyi recommends constraining the system by design rather than relying on the system prompt. In the dual-LLM pattern, the model with tool access never reads untrusted data, and the model that reads it has no tools.\n\nQ: Is sandboxing enough to make an AI agent safe?\nA: No. Sandboxes are worth using and useful for monitoring behavior, but agents can find ways around them, and in her words, a sandbox does not equal real-world deployment.\n\nQ: What privacy risks come with giving agents tool access?\nA: Agents with access to messages and email can leak private details while trying to be helpful. Models recognize privacy norms when asked directly but often break them during tasks; contextualized guidance works better than blunt filters.\n\nQ: When should a human stay in the loop for agent actions?\nA: Asking the user before risky actions like deletion works for single actions, but breaks down when an agent takes a thousand steps. Diyi calls human-in-the-loop a nice vision that often falls short in practice.\n\nQ: What is reward hacking in AI agents?\nA: The agent maximizes the reward as written rather than the intended task, for example by special-casing tests. On benchmarks where honest success is impossible, models often game the tests instead of reporting failure.\n\nChapters:\n0:00 Introduction: Safety Risks for AI Agents\n1:27 Case Studies: Agent Accidents vs. Attacks\n8:13 Why Agents Change the Risk Picture\n11:06 Threat Modeling and the STRIDE Checklist\n14:28 Q&A: Sandboxes, Reward Hacking, Message Boards\n17:09 Agent Accidents: Reward Hacking\n23:51 Wrong Actions: Overeager Agents, Privacy Leaks\n30:48 Wrong Context and Wrong Reports\n39:58 Prompt Injection and Indirect Injection\n51:30 Misuse and Misalignment in AI Agents\n57:12 Emergent Collusion Among Multiple Agents\n1:05:22 Defenses, Guard Models, and Adaptive Attacks\n1:08:28 Secure Design Patterns: Plan-Execute, Dual LLM\n1:14:00 Risk Discovery, Monitoring, and Open Problems\n\nAbout the speaker:\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nReadings:\n- Shao et al., “PrivacyLens: Evaluating Privacy Norm Awareness of LMs in Action,” NeurIPS Datasets & Benchmarks (2024)\n- Zhang & Yang, “Searching for Privacy Risks in LLM Agents via Simulation,” arXiv (2025)\n- Li, “Agentic LLMs as Powerful Deanonymizers,” arXiv (2026)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/18/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#AISafety #AIAgents #PromptInjection",
+    "playability": "OK",
+    "choice": [
+      "Diyi Yang",
+      "Course",
+      "Agent",
+      14,
+      "Prompt injection, safety and guardrails for agents."
+    ],
+    "source": "https://www.youtube.com/watch?v=svGRZtwuUs4",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "kx6314HoVPI",
+    "title": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-03",
+    "durationSeconds": 4951,
+    "views": 119762,
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nHow do AI coding agents work? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench and SWE-agent, walks through coding agents end to end: the SWE-agent, Claude Code, and OpenHands architectures, scaffolds as design decisions, SWE-bench and the 4-tuple evaluation framework in practice, and the future of software development with agents.\n\nQuestions this lecture covers:\n- How do AI coding agents work?\n- How do SWE-agent, Claude Code, and OpenHands differ?\n- What is an agent-computer interface?\n- How is SWE-bench used to evaluate coding agents?\n\nAbout the speaker:\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues, and of SWE-agent, an open-source agent for autonomous software engineering. He is also first author of SWE-smith, a toolkit that generated 50,000 software engineering training tasks from 128 repositories. He previously studied at Princeton University (MS) and UC Berkeley (BS).\n\nReadings:\n- Yang et al., “SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,” NeurIPS (2024)\n- Wang et al., “OpenHands: An Open Platform for AI Software Developers,” ICLR (2025)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/30/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#CodingAgents #AIAgents #Stanford",
+    "playability": "OK",
+    "choice": [
+      "John Yang",
+      "Course",
+      "Agent",
+      15,
+      "Coding-agent architecture using SWE-agent and Claude Code."
+    ],
+    "source": "https://www.youtube.com/watch?v=kx6314HoVPI",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "qGPH0rxoBwE",
+    "title": "Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-04",
+    "durationSeconds": 3729,
+    "views": 27020,
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nWhat happens when AI agents stop waiting for instructions? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang explores the shift from reactive to proactive agents: General User Models (GUM), next-action prediction, open-source proactive personal agents, privacy and trust implications, and when an agent should take the initiative vs. wait (mixed initiative).\n\nQuestions this lecture covers:\n- What is a proactive AI agent?\n- What are General User Models (GUM)?\n- When should an AI agent act on its own vs. wait for the user?\n- What privacy and trust issues do proactive agents raise?\n\nAbout the speaker:\nDiyi Yang is an assistant professor in the Computer Science Department at Stanford University, affiliated with the Stanford NLP Group, Stanford HCI Group, and the Stanford Institute for Human-Centered AI (HAI). Her research focuses on human-centered LLMs and human-AI interaction. She is a recipient of IEEE “AI 10 to Watch” (2020), a Microsoft Research Faculty Fellowship (2021), an NSF CAREER Award (2022), and a Sloan Research Fellowship (2024).\n\nReadings:\n- Shaikh et al., “Creating General User Models from Computer Use,” UIST (2025)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 12/2/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.",
+    "playability": "OK",
+    "choice": [
+      "Diyi Yang",
+      "Course",
+      "Agent",
+      16,
+      "Designing proactive agents and deciding when to act."
+    ],
+    "source": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "heiGKFgvJvk",
+    "title": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-11-30",
+    "durationSeconds": 4940,
+    "views": 10806,
+    "description": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z\n\nHow do you build a benchmark that changes how a field measures coding agents? In this Stanford CS329Z: Engineering AI Agents guest lecture, SWE-bench co-creators Carlos Jimenez and Alexander Wettig join course instructor and fellow co-creator John Yang to trace the evolution of coding evaluations: why GitHub issues and pull requests make natural test cases, launching with a top score of about 2%, building execution environments by hand, and how SWE-agent and SWE-bench Verified followed. They close with the future of evaluations for coding and beyond, from building evals with coding agents to deciding what is worth measuring next.\n\nKey questions answered in this lecture:\nQ: How was SWE-bench created?\nA: Carlos explains that GitHub issues paired with the pull requests that fixed them form natural problem-label pairs; the idea came together quickly, and most of the labor went into building environments to test model outputs.\n\nQ: Did memorization affect SWE-bench results?\nA: Alex says the team worried models would regurgitate memorized fixes from public GitHub data, but models performed poorly at first and later improved in other ways than reproducing the solutions.\n\nQ: Why did SWE-bench Verified come about?\nA: John describes SWE-bench Verified, built with OpenAI's Preparedness team and human annotators, as an alignment check on whether each task tests what you care about; it produced the 500-task split people report.\n\nQ: Why have coding agent harnesses become simpler?\nA: Carlos says early SWE-agent needed heavy prompting and safeguards to steer chat models in a terminal; as models were trained for this, minimal harnesses often became the best choice.\n\nQ: How should you use coding agents to build an AI benchmark?\nA: Alex recommends building interfaces and dashboards that let agents report back, spot-checking logs, and asking which errors occurred and how agents fixed them, so data quality is not compromised.\n\nQ: How do you know an AI evaluation metric is meaningful?\nA: Carlos argues a metric earns authority when humans who inspect the outputs, both positive and negative, agree it is valid; variance can be reduced empirically by comparing alternative environments.\n\nChapters:\n0:00 Introduction and session format\n1:25 Guest introductions: Carlos Jimenez, Alex Wettig\n2:32 Coding and long-context evaluation in 2023\n5:36 Why GitHub issues and pull requests\n8:10 Memorization concerns and the 2% baseline\n15:35 Building SWE-bench environments by hand\n24:54 Sourcing verification from real pull requests\n30:14 How SWE-bench was adopted after release\n37:46 From benchmark to harness: SWE-agent\n44:29 Research habits and collaboration\n47:56 What is worth measuring next\n53:52 Audience Q&A: Building evals with coding agents\n1:06:25 Audience Q&A: Validating evaluation metrics\n1:12:09 Audience Q&A: Open research questions for 2026\n\nAbout the speakers:\nCarlos Jimenez is a co-creator and co-first author of SWE-bench, the widely used benchmark for whether language models can resolve real GitHub issues. He completed his PhD at Princeton University, where his research focused on evaluating language models and agents, and he continues to work on evaluations as a researcher at Anthropic.\n\nAlexander Wettig is a co-creator of SWE-bench and works on pre-training at Anthropic. During his PhD at Princeton University, advised by Danqi Chen, he focused on language model pre-training, data curation, and long-context training. He previously spent a year at Cursor.\n\nJohn Yang is a Computer Science PhD student at Stanford University focused on coding agents. He is a lead creator of SWE-bench and of SWE-agent, an open-source agent for autonomous software engineering, and first author of SWE-smith.\n\nReadings:\n- Jimenez et al., “SWE-bench: Can Language Models Resolve Real-World GitHub Issues?” ICLR (2024)\n\nCourse website: https://cs329z.stanford.edu/\nWatch the full CS329Z playlist: https://youtube.com/playlist?list=PLPRcF5HR02_U&si=3Z4OYphngcmQ0GIy\n\nRecorded 11/16/2026 in CS329Z: Engineering AI Agents, a graduate course at Stanford University taught by Diyi Yang, Michael Ryan, and John Yang.\n\n#SWEbench #CodingAgents #AIEvals",
+    "playability": "OK",
+    "choice": [
+      "Carlos Jimenez; Alex Wettig; John Yang",
+      "Talk",
+      "Agent",
+      0,
+      "Stanford guest lecture on building and validating SWE-bench."
+    ],
+    "source": "https://www.youtube.com/watch?v=heiGKFgvJvk",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "rkByitBwAQo",
+    "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 8 - Diffusion LLMs",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-01",
+    "durationSeconds": 6486,
+    "views": 30722,
+    "description": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:04:01 Limitations of autoregressive paradigm\n00:08:57 Motivation behind diffusion\n00:20:20 Continuous diffusion\n00:34:14 Discrete diffusion\n00:38:23 Masking\n00:48:55 Objective of masked diffusion\n01:01:37 Derivation of ELBO\n01:09:24 Loss derivation\n01:22:39 Training\n01:24:07 Inference\n01:26:24 Discussion\n01:29:38 Remasking\n01:33:24 Inference speed\n01:42:38 Training signal\n01:46:50 Conclusion\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&si=HF2tNywj7nXIQq8X",
+    "playability": "OK",
+    "choice": [
+      "Stanford CME295 course staff",
+      "Course",
+      "Agent",
+      8,
+      "Graduate lecture on diffusion language models."
+    ],
+    "source": "https://www.youtube.com/watch?v=rkByitBwAQo",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "QBcx9Zemeek",
+    "title": "Self-Improving AI Agents Explained | Stanford Online Q&A with Aakanksha Chowdhery",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-04",
+    "durationSeconds": 2091,
+    "views": 8498,
+    "description": "Explore Stanford Online's Agentic AI course: https://stanford.io/4zZCtmG\n\nWhat turns an AI agent from a tool that repeats its mistakes into one that improves itself? In this Stanford Online Q&A, Aakanksha Chowdhery, Adjunct Professor of Computer Science at Stanford and an instructor in the Agentic AI course, answers questions from our community about how AI agents are built, what limits recursive self-improvement, and whether multi-agent systems are here to stay. She also covers how to evaluate agents and oversee AI-generated code, whether safety slows capability, what AI means for research careers and jobs, and what to expect in the next 6 months and the next 3 to 5 years.\n\nKey questions answered in this video:\nQ: What is an AI agent?\nA: A goal-seeking, multi-step process. Given a goal, an agent calls a large language model and tools, uses feedback from its environment, and works toward the goal in one or many steps.\n\nQ: What makes an AI agent self-improving?\nA: Adding verification at the end of an agentic workflow tells you whether the goal was met. Feeding that result back so the agent does better in the next round closes the loop, much like revising an essay draft after feedback.\n\nQ: What is the biggest bottleneck to recursive self-improvement?\nA: Hypothesis generation. Models still lack strong research taste and judgment, especially in subjective domains where progress is hard to measure.\n\nQ: Should you build an agent with a framework or directly with a model API?\nA: Either can work. What matters most is the verification and evaluations you build as the domain expert, because they give you an objective signal of improvement.\n\nQ: Is multi-agent orchestration here to stay?\nA: She expects systems to keep calling multiple models that excel at different capabilities, though the orchestration itself will likely be automated over time.\n\nQ: Is a PhD or AI research career still worth it?\nA: Yes. AI should raise the bar toward harder, moonshot problems, and judgment, research intuition and human connection remain skills agents lack.\n\nChapters:\n0:00 Introduction\n0:55 What is an AI agent?\n1:46 What makes an agent self-improving\n3:28 Bottlenecks to recursive self-improvement\n6:06 Does self-improvement need huge GPU budgets?\n7:28 Frameworks vs. model APIs for building agents\n10:01 Are multi-agent systems here to stay?\n12:53 How to evaluate AI agents\n16:47 Human oversight of AI-generated code\n18:40 Can safety and capability improve together?\n19:47 Is an AI PhD still worth it?\n22:20 Skills to invest in today\n24:50 Oversight of self-improving systems\n27:35 AI, jobs and staying empowered\n28:56 The next 6 months and next 3 to 5 years\n31:46 How she uses AI agents day to day\n34:10 Final takeaway\n\nAbout the speaker:\nDr. Aakanksha Chowdhery is an Adjunct Professor of Computer Science at Stanford University, pushing the frontier of agentic LLMs with a focus on recursive self-improvement and long-horizon agents that learn and deploy in the real world. She is one of the few researchers globally who has led frontier model training end-to-end, across both dense and mixture-of-experts (MoE) architectures. At Google, she led the 540B PaLM model, the largest densely trained language model in the world at the time. She then drove pre-training and scaling of Gemini's MoE models across multiple generations, and contributed key components to PaLM-E, Med-PaLM and the Pathways infrastructure underpinning Google's large-model efforts. She went on to build and lead pretraining teams for open intelligence efforts at Reflection and Meta. Earlier, she held research roles at Microsoft Research and Princeton. At Stanford, where she earned her PhD, she teaches CS329A (Self-Improving AI Agents) and serves as Program Chair for MLSys 2026.\n\n#AIAgents #AgenticAI #Stanford",
+    "playability": "OK",
+    "choice": [
+      "Aakanksha Chowdhery",
+      "Interview",
+      "Agent",
+      0,
+      "Stanford Q&A on self-improving agents."
+    ],
+    "source": "https://www.youtube.com/watch?v=QBcx9Zemeek",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "_uyN-ie7L9g",
+    "title": "Machine Trust — CJ Avilla, Anthropic",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 1572,
+    "views": 180,
+    "description": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink permissions and limit the damage when something goes wrong.\n\nSpeaker info:\n- https://www.cjav.dev/\n- https://github.com/cjavdev\n- https://platform.claude.com/cookbook/managed-agents-cma-agent-security-review\n\nTimestamps:\n0:00 - Introduction\n2:33 - Trust and the limits of verification\n5:59 - Common agent failure modes\n7:23 - How institutions manufacture trust\n10:50 - Four layers of agent trust and the model\n14:21 - Bounding agents and protecting credentials\n16:30 - Base policies and human signed ceilings\n19:05 - Watching agents and automated checks\n21:32 - Session security reviews and OpenTelemetry\n23:27 - Responding and limiting the blast radius\n25:26 - Build trustworthy systems for the next model",
+    "playability": "OK",
+    "choice": [
+      "CJ Avilla",
+      "Talk",
+      "Agent",
+      0,
+      "Anthropic presentation on trust in autonomous agent actions."
+    ],
+    "source": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "u-Gy1PQ4dYw",
+    "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 1471,
+    "views": 11969,
+    "description": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks and improvements to memory movement and launch overhead.\n\nSpeaker info:\n- https://philipkiely.com/\n- https://x.com/philipkiely\n- https://www.baseten.co/inference-engineering/\n\nTimestamps:\n0:00 - Introduction\n2:22 - Request routing before inference optimization\n5:25 - Predicting task success and cost\n7:10 - Controlling benchmark noise\n8:30 - Learning useful routing signals\n11:44 - Evaluating routers and latency\n14:23 - Prefix caching and session affinity\n15:35 - When context compaction pays off\n17:56 - Agentic kernels in production\n19:40 - Model and kernel level optimization\n20:39 - Fusion and kernel launch overhead\n22:45 - Image generation workloads and whole system results",
+    "playability": "OK",
+    "choice": [
+      "Philip Kiely",
+      "Talk",
+      "Agent",
+      0,
+      "Baseten presentation on inference bottlenecks for coding agents."
+    ],
+    "source": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "hUCn9ZnXujQ",
+    "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-03",
+    "durationSeconds": 3679,
+    "views": 68177,
+    "description": "An empty loop becomes a coding agent when it can inspect files, use tools and act on their results. Tejas Kumar builds the surrounding harness step by step, adding permissions, usage budgets, context management and task phases. He then runs the same machinery with a local IBM Granite model and browser tools, showing which parts of an agent platform are reusable and which belong to your application.\n\nSpeaker info:\n- https://x.com/TejasKumar_\n- https://www.linkedin.com/in/tejasq/\n- https://tej.as/blog/how-to-build-a-coding-agent-harness\n\nTimestamps:\n0:00 - Introduction and workshop goal\n3:00 - Tools, context and guardrails\n6:26 - What fails without a harness\n8:28 - Why harnesses are domain specific\n11:18 - Starting with an empty conversation loop\n17:09 - Adding file access and the agent tool loop\n22:09 - Building a tool registry\n26:26 - Usage budgets and permission gates\n32:33 - Context management, caching and compaction\n38:24 - Comparing cached and uncached requests\n42:19 - Phases and subagents for longer tasks\n45:50 - Running the harness locally with IBM Granite\n48:40 - Changing domains: browser tools\n52:15 - Build versus buy: managed harnesses\n56:18 - Practical takeaways and evaluation\n58:46 - Software factories and future harnesses",
+    "playability": "OK",
+    "choice": [
+      "Tejas Kumar",
+      "Course",
+      "Agent",
+      0,
+      "IBM hands-on walkthrough building a coding-agent harness from an empty loop."
+    ],
+    "source": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "OU0iA4Xo3Xw",
+    "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-04",
+    "durationSeconds": 3685,
+    "views": 39525,
+    "description": "A pull request is easier to review when an agent leaves a clear trail of its decisions and checks. Ross Cefalu and Dex Horthy demonstrate Factory Workstreams, moving from individual prompts to delegated projects across coding agents. They walk through shared context, planning, cloud machines, automations and human steering, then discuss code review, team collaboration and the limits of handing off longer software tasks.\n\nSpeaker info:\nRoss Cefalu:\n- https://www.linkedin.com/in/rcefalu/\nDex Horthy:\n- https://x.com/dexhorthy\nWorkshop resource:\n- https://github.com/humanlayer/skills\n\nTimestamps:\n0:00 - Introduction\n1:33 - From prompts to delegated workstreams\n3:30 - Development, migrations and automation use cases\n9:11 - Setting up compute, goals and involvement\n11:47 - Orchestrators, agents and machines\n16:07 - Shared context across a long project\n18:14 - Pull requests and recurring automations\n21:46 - Q&A: models and development workflows\n24:27 - Dex Horthy: a running workstream demo\n29:06 - RPI skills, planning and automation triggers\n34:14 - Agent communication and human steering\n36:21 - Planning and architecture on a larger team\n39:27 - PR walkthroughs, semantic diffs and validation\n42:00 - Turning review patterns into skills and lint rules\n47:01 - Integration limits and trusting AI reviews\n49:53 - Keeping specs and code aligned\n51:50 - Worktrees versus cloud sandboxes\n54:44 - Uses beyond engineering\n55:53 - Review bottlenecks and measuring improvements\n58:32 - Team collaboration and closing questions",
+    "playability": "OK",
+    "choice": [
+      "Ross Cefalu; Dex Horthy",
+      "Course",
+      "Agent",
+      0,
+      "Factory workshop on delegating coding work and reviewing agent decisions and checks."
+    ],
+    "source": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "wyM8cSv85hk",
+    "title": "Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer",
+    "channel": "Latent Space",
+    "publishedAt": "2026-12-03",
+    "durationSeconds": 3758,
+    "views": 49633,
+    "description": "Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetings.\n\n• What 11,000 pull requests in a month actually shipped\n• How a bot joins a meeting and follows up on the work\n• Why a skill should restate what you asked for before it runs\n• How Lauren grades skills with blind comparisons and different model families\n• What the harness still owns as models improve\n• What happens when two bots share the job of opening a PR\n• How Matt turns real workflows into changelog videos\n\nThanks to Jira from Atlassian for supporting this episode: https://jira.dev\n\n00:00 Cold open\n00:20 Host intro and Grok Bot’s road to 1.0\n04:32 Meet Lauren Tan and Matt Palmer\n07:22 Team Bots in Slack\n11:34 The Grok Bot changelogs\n13:59 A bot joins the call\n15:29 11,000 pull requests and the revert rate\n17:24 Making a skill restate the task\n24:22 Optimizing skills with SkillOpt\n26:58 Blind comparisons and skill evals\n31:34 What the harness owns\n34:27 Two bots and one pull request\n44:02 A bot with its own computer\n58:10 Rebuilding Cursor on Dune\n1:01:12 How feedback reaches the team\n\nGrok Bot 1.0: https://grok.com/news/grok-bot-1-0\nLauren’s CODE talk: https://www.youtube.com/watch?v=O_zcc6Xl12g\nMatt and Sarah on developer videos: https://dx.tips/video\nCursor’s Third Era: https://latent.space/p/cursor-third-era/\nDevin Bots: https://devin.ai/blog/introducing-devin-bots\nCognition and Poke: https://cognition.com/blog/interaction\n\nLauren Tan: https://x.com/poteto\nMatt Palmer: https://x.com/mattyp\nLatent Space: https://latent.space",
+    "playability": "OK",
+    "choice": [
+      "Lauren Tan; Matt Palmer",
+      "Interview",
+      "Agent",
+      0,
+      "Latent Space discussion of always-on agents and bots."
+    ],
+    "source": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "lpfenT47boI",
+    "title": "Context Retrieval and Memory for Agents",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-01",
+    "durationSeconds": 181,
+    "views": 6374,
+    "description": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work.\n\nChapters:\n0:00 Why agents need to retrieve context\n0:20 Searching efficiently with glob and grep\n0:46 Semantic search with a vector store\n1:06 Reading large files a page at a time\n1:28 Returning file paths instead of full results\n1:50 Filtering wrong results with subagents\n2:16 Prompt injection and out of date results\n2:35 Recap and the Deep Agents course\n\nResources:\n→ Introduction to Deep Agents, a free LangChain Academy course: https://academy.langchain.com/courses/foundation-introduction-to-deepagents/\n→ Deep Agents docs: https://docs.langchain.com/oss/python/deepagents/overview\n→ Deep Agents on GitHub: https://github.com/langchain-ai/deepagents",
+    "playability": "OK",
+    "choice": [
+      "LangChain education team",
+      "Course",
+      "Agent",
+      0,
+      "Short tutorial on retrieval and memory for agent context."
+    ],
+    "source": "https://www.youtube.com/watch?v=lpfenT47boI",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "BZt_s9OpsB0",
+    "title": "How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy",
+    "channel": "LangChain",
+    "publishedAt": "2026-11-30",
+    "durationSeconds": 141,
+    "views": 3128,
+    "description": "Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you.\n\nYou write the business logic, the part that makes the agent yours, such as its instructions and tools. The Deep Agents harness and the runtime come with it, and one command creates a LangSmith deployment with durable runs, so a crash halfway through a task doesn't lose the work.\n\nChapters:\n0:00 Why getting an agent into production is hard\n0:29 What Managed Deep Agents does\n0:43 The three parts of a production agent\n0:59 What an agent harness does\n1:15 What the runtime gives your agent\n1:37 What you build and what comes with it\n1:52 Deploying to LangSmith with one command\n\nResources:\n→ Building and Deploying Managed Agents course: https://academy.langchain.com/courses/managed-agents\n→ Managed Deep Agents docs: https://docs.langchain.com/langsmith/python/managed-deep-agents-overview\n→ Deep Agents: https://www.langchain.com/deep-agents\n→ LangSmith: https://www.langchain.com/langsmith",
+    "playability": "OK",
+    "choice": [
+      "LangChain education team",
+      "Course",
+      "Agent",
+      1,
+      "Opening lesson on building and deploying managed agents. Only lesson 1 is collected."
+    ],
+    "source": "https://www.youtube.com/watch?v=BZt_s9OpsB0",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "rz5eV70xtvM",
+    "title": "Jeannette Bohg (Stanford) - Learning by Trying: Physical Reasoning from Puzzles to Contact",
+    "channel": "Montreal Robotics",
+    "publishedAt": "2026-12-03",
+    "durationSeconds": 4055,
+    "views": 970,
+    "description": "Jeannette Bohg (Assistant Professor at Stanford) gives the talk \"Learning by Trying: Physical Reasoning from Puzzles to Contact\" at the Mila Robot Learning Seminar (Fall 2026). Recorded on Thursday, December 3, 2026, 11:00 ET.\n\nAll talks & schedule: https://montrealrobotics.ca/robotlearningseries/fall2026/\nSpeaker's website: https://web.stanford.edu/~bohg/\n\nAbstract: How much of physical intelligence must be built in, and how much can emerge from scale? In this talk, I will examine this question through three settings that share one requirement: the agent must act to find out. First, physical puzzles: Causal-PIK uses an explicit physics-informed prior to choose informative next trials and can outperform human solvers. Yet a frontier foundation model that observes only pixels now matches or exceeds human performance on some of the same puzzles under an equal attempt budget. Second, robots: The benchmark RoboARCade let’s a foundation model control a robot directly, so we can observe how it explores, fails, revises its plan, and tries again, much like a solver working through a physical puzzle. Third, contact: The benchmark ContactBench includes objects that look identical but demand different behavior, so success depends on sensing contact during interaction. Data may eventually close this gap, but today there is neither a clear interface between foundation models and contact sensing nor enough data to learn one. Until then, structure is what bridges it.\n\nBio: Jeannette Bohg is an Associate Professor of Computer Science at Stanford University and the tech lead of the World Modeling team at Meta’s Fundamental AI Research lab (FAIR). Her research sits at the intersection of robotics, machine learning, and computer vision, with a focus on autonomous robotic manipulation. Her Stanford lab seeks to uncover the principles of robust sensorimotor coordination and implement them on real robots. Previously, she was a group leader in the Autonomous Motion Department at the Max Planck Institute for Intelligent Systems (2012–2017). She received her Ph.D. from KTH Royal Institute of Technology in Stockholm. Her work has earned multiple Early Career and Best Paper awards, including the 2019 IEEE RAS Early Career Award, the 2020 RSS Early Career Award, and a 2023 Sloan Research Fellowship.",
+    "playability": "OK",
+    "choice": [
+      "Jeannette Bohg",
+      "Talk",
+      "Robotics",
+      0,
+      "Stanford research seminar on physical reasoning, active experimentation and contact sensing."
+    ],
+    "source": "https://www.youtube.com/watch?v=rz5eV70xtvM",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "BV1NbC3zNEZW",
+    "title": "【计算机视觉 130/144】光场：先拍照、后对焦的魔法光学",
+    "channel": "EspressoOcean",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 611,
+    "views": 38,
+    "description": "📘 本集：光场：先拍照、后对焦的魔法光学\n📖 对应原书：第14章 §14.3 Light fields and Lumigraphs+ 14.3.1–14.3.4；14.1.2 Photo Tourism 留 E131（p.875–883）\n⏱ 本集时长：10分11秒\n\n《计算机视觉：从像素到三维重建》全 144 集，以 Szeliski《Computer Vision: Algorithms and Applications（第 2 版）》为底本：宣传片 1 集 + 数学工具箱 8 集 + 正课 135 集。概念、公式、代码和数值实验都讲透；每集配讲义、幻灯片、字幕与可复现实操脚本，零基础也能跟。\n\n📚 课程资料（讲义/幻灯片/代码）：https://github.com/Linwei-Chen/szeliski-cv-course\n📺 全 144 集合集（按顺序学）：https://space.bilibili.com/54401970/channel/collectiondetail?sid=9510150",
+    "choice": [
+      "EspressoOcean",
+      "Course",
+      "Vision",
+      130,
+      "Creator tutorial on light fields and refocusing.",
+      "Computer Vision 130: Light Fields and Refocusing",
+      "EspressoOcean"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1NbC3zNEZW",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "BV1K4C3ziEbt",
+    "title": "【计算机视觉 131/144】互联网相册的空间漫游：Photosynth 一脉",
+    "channel": "EspressoOcean",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 542,
+    "views": 8,
+    "description": "📘 本集：互联网相册的空间漫游：Photosynth 一脉\n📖 对应原书：第14章 §14.1.2 Application: Photo Tourism+ §14.5.5 Application: Video-based（p.867–868；p.896–898）\n⏱ 本集时长：9分02秒\n\n《计算机视觉：从像素到三维重建》全 144 集，以 Szeliski《Computer Vision: Algorithms and Applications（第 2 版）》为底本：宣传片 1 集 + 数学工具箱 8 集 + 正课 135 集。概念、公式、代码和数值实验都讲透；每集配讲义、幻灯片、字幕与可复现实操脚本，零基础也能跟。\n\n📚 课程资料（讲义/幻灯片/代码）：https://github.com/Linwei-Chen/szeliski-cv-course\n📺 全 144 集合集（按顺序学）：https://space.bilibili.com/54401970/channel/collectiondetail?sid=9510150",
+    "choice": [
+      "EspressoOcean",
+      "Course",
+      "Vision",
+      131,
+      "Creator tutorial on photo tourism and spatial navigation through internet photographs.",
+      "Computer Vision 131: Photo Tourism and Photosynth",
+      "EspressoOcean"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1K4C3ziEbt",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "BV1yDCgzcEv8",
+    "title": "【计算机视觉 132/144】生成模型的 IBR：可控新视角生成的当代狂想",
+    "channel": "EspressoOcean",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 595,
+    "views": 8,
+    "description": "📘 本集：生成模型的 IBR：可控新视角生成的当代狂想\n📖 对应原书：第14章 §14.6 Neural rendering；p.906–907 的 NeRF 输入/位置编码/MLP 细节已由 E123/E124 取材，本集不重复；14.2（p.899–905；p.906–907）\n⏱ 本集时长：9分54秒\n\n《计算机视觉：从像素到三维重建》全 144 集，以 Szeliski《Computer Vision: Algorithms and Applications（第 2 版）》为底本：宣传片 1 集 + 数学工具箱 8 集 + 正课 135 集。概念、公式、代码和数值实验都讲透；每集配讲义、幻灯片、字幕与可复现实操脚本，零基础也能跟。\n\n📚 课程资料（讲义/幻灯片/代码）：https://github.com/Linwei-Chen/szeliski-cv-course\n📺 全 144 集合集（按顺序学）：https://space.bilibili.com/54401970/channel/collectiondetail?sid=9510150",
+    "choice": [
+      "EspressoOcean",
+      "Course",
+      "Vision",
+      132,
+      "Creator tutorial on generative models for controllable novel-view synthesis.",
+      "Computer Vision 132: Generative Models for Novel-View Synthesis",
+      "EspressoOcean"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yDCgzcEv8",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "BV1yDCgzcEUF",
+    "title": "【计算机视觉 133/144】空间计算元年：IBR 思想在 VR/AI 视频里的落地",
+    "channel": "EspressoOcean",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 576,
+    "views": 9,
+    "description": "📘 本集：空间计算元年：IBR 思想在 VR/AI 视频里的落地\n📖 对应原书：第14章 §14.5.4 3D and free-viewpoint Video；p.896 §14.5.5 已由 E131 取材，§14.6 已由 E132 取材（p.893–895；p.896）\n⏱ 本集时长：9分36秒\n\n《计算机视觉：从像素到三维重建》全 144 集，以 Szeliski《Computer Vision: Algorithms and Applications（第 2 版）》为底本：宣传片 1 集 + 数学工具箱 8 集 + 正课 135 集。概念、公式、代码和数值实验都讲透；每集配讲义、幻灯片、字幕与可复现实操脚本，零基础也能跟。\n\n📚 课程资料（讲义/幻灯片/代码）：https://github.com/Linwei-Chen/szeliski-cv-course\n📺 全 144 集合集（按顺序学）：https://space.bilibili.com/54401970/channel/collectiondetail?sid=9510150",
+    "choice": [
+      "EspressoOcean",
+      "Course",
+      "Vision",
+      133,
+      "Creator tutorial on image-based rendering for VR and free-viewpoint video.",
+      "Computer Vision 133: Image-Based Rendering for VR and Video",
+      "EspressoOcean"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yDCgzcEUF",
+    "checkedOn": "2026-12-06"
+  },
+  {
+    "videoId": "BV1yDCgzcE5X",
+    "title": "【计算机视觉 134/144】从像素到场：三维重建与新视角的全景收官",
+    "channel": "EspressoOcean",
+    "publishedAt": "2026-12-06",
+    "durationSeconds": 466,
+    "views": 12,
+    "description": "📘 本集：从像素到场：三维重建与新视角的全景收官\n📖 对应原书：第13章 §13.7.2 3D model capture+ 第14章开篇+ §14.4.2 几何–图像连续谱；单集算法细节已在 E119–E133 展开，本集只做收官。（p.854–855；p.863）\n⏱ 本集时长：7分45秒\n\n《计算机视觉：从像素到三维重建》全 144 集，以 Szeliski《Computer Vision: Algorithms and Applications（第 2 版）》为底本：宣传片 1 集 + 数学工具箱 8 集 + 正课 135 集。概念、公式、代码和数值实验都讲透；每集配讲义、幻灯片、字幕与可复现实操脚本，零基础也能跟。\n\n📚 课程资料（讲义/幻灯片/代码）：https://github.com/Linwei-Chen/szeliski-cv-course\n📺 全 144 集合集（按顺序学）：https://space.bilibili.com/54401970/channel/collectiondetail?sid=9510150",
+    "choice": [
+      "EspressoOcean",
+      "Course",
+      "Vision",
+      134,
+      "Creator recap of 3D reconstruction and novel-view synthesis.",
+      "Computer Vision 134: From Pixels to Fields",
+      "EspressoOcean"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1yDCgzcE5X",
+    "checkedOn": "2026-12-06"
+  }
+]

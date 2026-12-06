@@ -1,0 +1,49 @@
+{
+  "updatedOn": "2026-12-06",
+  "uploadWindow": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "baseCount": 1629,
+  "addedCount": 19,
+  "newTotal": 1648,
+  "removedCount": 0,
+  "addedIds": [
+    "ST-1655",
+    "ST-1656",
+    "ST-1657",
+    "ST-1658",
+    "ST-1659",
+    "ST-1660",
+    "ST-1661",
+    "ST-1662",
+    "ST-1663",
+    "ST-1664",
+    "ST-1665",
+    "ST-1666",
+    "ST-1667",
+    "ST-1668",
+    "ST-1669",
+    "ST-1670",
+    "ST-1671",
+    "ST-1672",
+    "ST-1673"
+  ],
+  "addedPlatforms": {
+    "YouTube": 14,
+    "Bilibili": 5
+  },
+  "addedSections": {
+    "Course": 13,
+    "Talk": 4,
+    "Interview": 2
+  },
+  "addedFocusAreas": {
+    "Agent": 13,
+    "Robotics": 1,
+    "Vision": 5
+  },
+  "backfills": [],
+  "verification": "Primary YouTube watch-page and Bilibili detail metadata checked. Playback and subtitles not tested. Andrea Tagliasacchi seminar excluded: watch metadata unavailable.",
+  "seriesPolicy": "CS329Z lectures 14–16 extend existing series 1–13. Guest seminar remains a Talk. CME295 lecture 8 extends its existing 2026 series. Bilibili lessons 130–134 share the existing EspressoOcean series with lesson 104; collection is incomplete."
+}
