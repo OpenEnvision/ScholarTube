@@ -1,0 +1,333 @@
+[
+  {
+    "videoId": "gx4J9WvG1cY",
+    "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-10",
+    "durationSeconds": 6313,
+    "views": 39475,
+    "description": "For more information about Stanford’s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:00:59 Transformers\n00:05:38 Large Language Models\n00:13:18 LLM training\n00:17:01 Reinforcement learning with LLMs\n00:20:54 LLM systems\n00:26:29 AI Agents\n00:29:17 LLM evaluation\n00:33:12 Diffusion LLMs\n00:37:35 Multimodality\n00:54:03 Jev and decision models\n01:06:08 Looped Transformers\n01:07:54 Other research directions\n01:09:31 Closing thoughts\n01:44:12 Thank you!\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&si=HF2tNywj7nXIQq8X",
+    "playability": "OK",
+    "choice": [
+      "Stanford CME295 course staff",
+      "Course",
+      "Agent",
+      9,
+      "Graduate lecture on current topics in transformers and language models."
+    ],
+    "source": "https://www.youtube.com/watch?v=gx4J9WvG1cY",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "4nqAwz7TXtE",
+    "title": "Modern AI Engineering: Prompting, RAG & Agents | Stanford CS230 Lecture 8 with Kian Katanforoosh",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-10",
+    "durationSeconds": 6350,
+    "views": 23288,
+    "description": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nWhy does a powerful language model still need so much engineering around it before it can power a real product? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh covers modern AI engineering, the methods that augment an off-the-shelf LLM. He walks through the limits of standalone models and context windows, prompt engineering (few-shot prompts, chain of thought, prompt chains, and LLM-as-judge), the trade-offs of fine-tuning, and retrieval-augmented generation (RAG). He then shows how AI agents are built from tools, execution loops, and a harness, how personal agents add proactivity, long-horizon work, memory, and autonomy, and how to evaluate agents before deployment.\n\nKey questions answered in this lecture:\nQ: Why do LLMs need to be augmented for real-world products?\nA: Katanforoosh points to gaps in domain knowledge, inconsistent style and format, ambiguity in task-specific judgments, and difficulty controlling outputs. Larger context windows do not fully solve this, because in needle-in-a-haystack tests models tend to find facts at the beginning or end of a long input more reliably than in the middle.\n\nQ: How do zero-shot, few-shot, chain-of-thought, and prompt-chain techniques differ?\nA: A few-shot prompt gives labeled examples that calibrate the model to your standard, and chain of thought asks it to reason step by step. A prompt chain splits a complex task into stages so each prompt can be tested and improved separately, using evals that can include an LLM acting as judge.\n\nQ: Why is Katanforoosh cautious about fine-tuning, and how does RAG help?\nA: Fine-tuning needs labeled data, risks catastrophic forgetting, and may have to be repeated when a better foundation model arrives, while few-shot prompts carry over to new models. RAG embeds a curated knowledge base, retrieves the closest documents to a query, and adds them to the prompt, which keeps answers grounded, current, and traceable to sources.\n\nQ: How do tools, execution loops, and a harness turn an LLM into an agent?\nA: Using a flight-booking example, he shows an LLM calling tools such as flight search and calendar access in a reason-and-act loop, adjusting when a search fails. The harness is the infrastructure around the model that supplies memory, permissions, spending limits, execution state, and human approval, which can be deterministic rules or confidence-based.\n\nQ: How do personal agents handle proactivity, memory, and autonomy?\nA: Agents can act on schedules or event triggers, run long tasks by preserving state and resuming after human approval, and keep separate short-term and long-term memory because loaded context costs tokens. Katanforoosh describes autonomy as a mix of tool-level permissions, policy enforcement, and knowing when to escalate to a human.\n\nQ: How do you evaluate an AI agent before deploying it to many users?\nA: He frames evaluation around three questions: did the agent achieve the outcome, did it take the right steps and use the right tools, and does it act consistently within its permissions. Component-level analysis finds where a workflow broke, and graders can be code-based, model-based, or human, alongside staged releases.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. [CONFIRM AND ADD BIO FROM COURSE PAGE]\n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 17, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#AIAgents #RAG #Stanford",
+    "playability": "OK",
+    "choice": [
+      "Kian Katanforoosh",
+      "Course",
+      "Agent",
+      8,
+      "Stanford CS230 lecture on prompting, retrieval and agent engineering."
+    ],
+    "source": "https://www.youtube.com/watch?v=4nqAwz7TXtE",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "TyXdoxxVgYU",
+    "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
+    "channel": "Stanford Online",
+    "publishedAt": "2026-12-08",
+    "durationSeconds": 3175,
+    "views": 29818,
+    "description": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai\n\nIn a CS153 Frontier Systems lecture, the class follows Google's TPUs from the data center to the people who train on them. Rob Riachi, a research engineer at Google DeepMind, describes how he went from a software engineer with no machine learning background and no PhD to a core contributor on Nano Banana. Along the way, a roommate pushed him to teach himself CUDA. He then built a ray tracing engine that used a GAN for real-time super resolution and did open-source work making Whisper run fast on Apple Silicon.\n\nUsing Nano Banana as a case study, Riachi explains why the team moved away from text-to-image and toward editing built into the language model. The bet was that a model trained on the internet's text could handle media tasks it was never explicitly trained for. He talks frankly about the trade-offs in the first Gemini native image release, which came out a week before OpenAI's Ghibli moment, and about the jumps in quality with Nano Banana and Nano Banana Pro. He then applies those lessons to the course's One-Person Frontier Lab project. Pick a niche eval to own. Inspect your data right before it reaches the model. Review every post-training example by hand. Put the model in front of real users, and turn their complaints into a held-out eval.\n\nIn Q&A, Riachi covers abstract versus pixel-space representations, the growing share of compute going to RL, and why real-time multimodal generation is so hard to serve. He also explains why the simplest architectures tend to scale best and how he relies on safety and policy experts to think through second-order effects. His advice to students is to become AI native, go breadth first, and trust that you can teach yourself anything.\"\n\nFollow along with the course schedule and syllabus. Visit: https://cs153.stanford.edu/\n\nAbout the speaker:\nRobert \"Rob\" Riachi is a research engineer at Google DeepMind. In two and a half years there, he has worked on the Imagen 2 through Imagen 4 models, Veo, Gemini native image generation, Nano Banana and Nano Banana Pro, as well as world simulation and omni-modal work. Over the past year, his focus has been pre-training at the frontier, including Gemini 2.5 and Gemini 3. He recently moved to work on code.\n\nRob joined DeepMind on the applied team, where he distilled and post-trained models for launch. He later moved into research alongside some of the field's leading diffusion researchers. Before DeepMind, he held software and machine learning engineering roles at companies including Bloomberg and Splunk.\n\nRob is largely self-taught in machine learning. He studied computer science and statistics at the University of Waterloo. While working full-time, he taught himself CUDA, built a GPU ray tracing engine with real-time super resolution, and worked on open-source projects to run Whisper on Apple Silicon.\n\nView the full playlist: https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA",
+    "playability": "OK",
+    "choice": [
+      "Robert Riachi",
+      "Course",
+      "Vision",
+      0,
+      "Stanford CS153 lecture on engineering frontier image-generation models."
+    ],
+    "source": "https://www.youtube.com/watch?v=TyXdoxxVgYU",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "d9EXwn1Eshs",
+    "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-16",
+    "durationSeconds": 2662,
+    "views": 2615,
+    "description": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongside tests. The workshop also covers CI failure diagnosis, merge controls and checks across repositories and pull requests.\n\nSpeaker info:\n- https://ai.engineer/speakers/taylor-luttrell-williams\n- https://github.com/sonar-samples/workshop-gitar-nov\n\nTimestamps:\n0:00 - Introduction\n0:58 - Setup and workshop goals\n4:26 - Why code verification matters\n8:03 - Context, review rules and CI\n10:40 - Forking the Boxoffice workshop repository\n13:30 - Opening the three pull requests\n16:19 - Stage 1: Reviewing ticket transfers\n20:14 - Finding and fixing the cancellation bug\n23:30 - Stage 2: Adding business context and rules\n29:38 - Stage 3: Configuring automatic merges\n33:07 - Diagnosing the QR ticket CI failure\n36:24 - Automatic fixes and merges\n38:48 - Functional validation and integrations\n40:31 - Cross repository checks and security\n43:26 - Wrap up",
+    "playability": "OK",
+    "choice": [
+      "Taylor Luttrell-Williams",
+      "Course",
+      "Agent",
+      0,
+      "Sonar hands-on workshop on using an agent to check code behavior in continuous integration."
+    ],
+    "source": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "5jxA7FRxFso",
+    "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-16",
+    "durationSeconds": 2238,
+    "views": 4647,
+    "description": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend.\n\nSpeaker info:\n- https://ai.engineer/speakers/arundeep-nagaraj\n- https://github.com/nadetastic\n- https://github.com/kirodotdev-labs/sample-kiro-crew-app-workshop\n\nRecorded at AI Engineer Code Summit on November 10, 2026. The event credits and hackathon offers mentioned in this recording have ended.\n\nTimestamps:\n0:00 - Introduction and Kiro Crew overview\n2:50 - Why agent work needs more than chat\n4:57 - What goes into a Crew app\n6:07 - A software factory for issue triage\n7:50 - Backlog Factory and workshop setup\n11:17 - Getting the workshop repository\n13:40 - Installing and enabling the workshop app\n18:21 - Starting the guided labs\n19:30 - Triaging issues on the board\n20:57 - Adding a bug reproducer\n23:56 - Adding the reviewer agent\n26:46 - Reviewing diffs and parallel agent work\n29:13 - Customizing and sharing the app\n30:51 - Recap: From issue to reviewed fix\n35:05 - Resources and event announcements",
+    "playability": "OK",
+    "choice": [
+      "Arundeep Nagaraj; Dan Kiuna",
+      "Course",
+      "Agent",
+      0,
+      "AWS workshop on building a Kiro Crew application and task-board interface."
+    ],
+    "source": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "bQp756z71R0",
+    "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-15",
+    "durationSeconds": 3505,
+    "views": 18054,
+    "description": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human attention focused on what is worth shipping.\n\nSpeaker info:\n- https://github.com/sortafreel\n- https://posthog.com/self-driving\n\nTimestamps:\n0:00 - Introduction\n4:06 - Live demo: From product error to pull request\n6:51 - Audience feature requests\n7:55 - Sources, triggers and the research pipeline\n11:47 - Inside PostHog’s production inbox\n15:28 - From bug fixes to a feature factory\n17:53 - Scouts and persistent memory\n21:24 - Scouts in production\n26:02 - Benchmarking agents with rubrics\n28:23 - Ranking reports and reducing noise\n32:39 - Replay Vision and user behavior\n36:00 - Follow up checks after a merge\n38:21 - Reviewing audience submitted features\n40:55 - Engineering lessons: Benchmarks, context and memory\n45:17 - Checking the live website changes\n47:16 - Q&A: Code review benchmarks and reliability\n52:33 - Q&A: Memory, session replay and integrations",
+    "playability": "OK",
+    "choice": [
+      "Alex Lebedev",
+      "Talk",
+      "Agent",
+      0,
+      "PostHog engineering case study connecting product signals to agent-driven fixes and features. Scale claims are presenter claims."
+    ],
+    "source": "https://www.youtube.com/watch?v=bQp756z71R0",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "G5HSZdJKzCQ",
+    "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-14",
+    "durationSeconds": 2745,
+    "views": 9545,
+    "description": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent workflows with the infrastructure and judgment that make them useful.\n\nSpeaker info:\nCharlie Meyer:\n- https://charliemeyer.xyz/\nGiovanni D’Antonio:\n- https://www.giovannidantonio.com/\nDevin in Slack:\n- https://docs.devin.ai/integrations/slack\n\nTimestamps:\n0:00 - Introduction: working with agents in Slack\n2:49 - Building a persistent Devin teammate\n6:40 - Separating planning from execution\n8:44 - Shared context, memory and PR review\n13:25 - Demo: bug triage and vulnerability updates\n17:47 - Live previews and team collaboration\n20:18 - Q&A: memory and delegated access\n21:53 - Giovanni: the intelligence behind agents\n25:35 - Model training and proprietary data\n30:47 - Creative demos with Devin\n34:55 - Using Devin and training data Q&A\n37:54 - Defensive security Q&A\n39:45 - Training data lineage\n42:23 - Evaluations, human review and reward hacking",
+    "playability": "OK",
+    "choice": [
+      "Charlie Meyer; Giovanni D'Antonio",
+      "Course",
+      "Agent",
+      0,
+      "Cognition walkthrough of Devin workflows in Slack and code review."
+    ],
+    "source": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "TqWEJhxcWzk",
+    "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-13",
+    "durationSeconds": 3721,
+    "views": 19357,
+    "description": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and sandboxing fit into the workflow.\n\nSpeaker info:\nElise Gonzales - https://ai.engineer/speakers/elise-gonzales\nBradford Chang - https://ai.engineer/speakers/bradford-chang\n\nWorkshop:\n- https://github.com/omnigent-ai/agentic-sdlc-workshop\n\nTimestamps:\n0:00 - Introduction and the review bottleneck\n4:04 - What Omnigent adds above coding agents\n8:19 - The workshop workflow\n10:54 - Forking the example repository\n13:06 - Neon AI Gateway and repository secrets\n26:00 - Enabling GitHub Actions\n27:32 - Opening the first pull request\n32:22 - Reading the review findings\n35:15 - Changing the review focus\n38:10 - Switching models and rerunning review\n40:27 - The Omnigent interface and collaboration\n48:50 - Triggering a repair from a PR comment\n50:44 - Sandboxing and tool policies\n53:39 - Inspecting the fix and regression test\n54:38 - Demonstrating policy enforcement\n57:13 - Takeaways and issue automation",
+    "playability": "OK",
+    "choice": [
+      "Elise Gonzales; Bradford Chang",
+      "Course",
+      "Agent",
+      0,
+      "Databricks workshop on agentic code review and tested fixes."
+    ],
+    "source": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "RCHv_id4yJU",
+    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+    "channel": "Latent Space",
+    "publishedAt": "2026-12-15",
+    "durationSeconds": 3395,
+    "views": 4842,
+    "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals?\n\nWhen we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.\n\nAlex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.\n\nSince we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.\n\n• From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench\n• How to run hundreds of isolated trials in parallel\n• What changes when the user in your eval is another model?\n• A live walkthrough of a math task in Harbor Hub\n• How to catch an agent reward hacking the reward hacking check\n• Turning “this sucks” into a rubric the next agent can use\n• Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task\n• How to stop an expensive eval early when a model is losing\n• What $400M a week in token spend measures and when to start post-training\n\nThanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. https://jira.dev\n\nDisclosure — swyx is an angel investor in Manifest.\n\nShow notes\nAlex Shaw (@alexgshaw) — https://x.com/alexgshaw\nManifest and Harbor Hub launch — https://x.com/alexgshaw/status/2132898562648539598\nXiangning Lin’s NeurIPS takeaways — https://x.com/Rosierosiiiie/status/2132277375010533646\nHarbor documentation — https://docs.harborframework.com/\nHarbor Hub — https://hub.harborframework.com/\nOur earlier Terminal-Bench episode — https://youtu.be/rTuU8FUlIvY\n\nChapters\n00:00 How Harbor became the standard for agent evals\n00:37 Manifest\n01:20 Evals 301\n01:40 Jira by Atlassian\n02:33 Alex Shaw introduces Manifest\n03:43 Harbor takes off\n04:24 From SWE-bench patches to terminal agents\n06:46 Inside a Harbor task\n11:08 Why Terminal-Bench keeps getting harder\n16:30 A math task in Harbor Hub\n20:30 Testing the grader by asking agents to cheat\n26:00 Turning taste into a writing rubric\n31:00 How teams use evals to build software\n34:36 Sharing tasks and comparing runs in Harbor Hub\n39:39 What makes a good eval task?\n42:59 Picking a model without running every combination\n45:30 Who Manifest is hiring\n49:00 How the founders met\n53:22 Disclosure — swyx invested in Manifest\n54:14 500T tokens a week at recording, 600T+ at launch\n55:13 When to post-train",
+    "playability": "OK",
+    "choice": [
+      "Alex Shaw",
+      "Interview",
+      "Agent",
+      0,
+      "Technical interview about Harbor and Terminal-Bench agent evaluation workflows."
+    ],
+    "source": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "Ra9R_egIXLQ",
+    "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+    "channel": "Latent Space",
+    "publishedAt": "2026-12-07",
+    "durationSeconds": 5434,
+    "views": 4251,
+    "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44\n\nA single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is for one patient. How do you get the economics of mass production when the batch size stays at one?\n\nWe visited Fred Parietti, MIT robotics PhD and cofounder and CEO of Multiply Labs, to see his answer. Multiply builds robots that can work with equipment drugmakers already use. As Fred puts it, “Our motto is never mess with biology.”\n\nWhere does physical AI earn its keep? Fred says his team can hand-code most of the work. It’s the last 5–10% of oddball tasks that make learning from demonstrations worth the trouble. Even collecting those demonstrations poses a problem. Give an expert a joystick and you change the very behavior you’re trying to capture.\n\nListen and read the show notes at https://latent.space/p/multiply/\nMeet Fred and the team at https://www.multiplylabs.com/team\n\nChapters\n00:00 How many demonstrations does a robot need?\n01:29 Inside Multiply Labs’ robotic factory\n09:00 Why charge for usage in manufacturing?\n12:30 Moving risk from biology to engineering\n16:20 Why Fred wants humanoids on wheels\n19:45 Where hand-coded automation gives way to physical AI\n39:55 The economics of a batch of one\n44:22 How teleoperation changes an expert’s behavior\n47:10 When 5–10 demonstrations can be enough, according to Fred\n58:30 What Formula One engineers bring to robotics\n1:00:02 Can US manufacturing come back without the jobs?\n1:10:02 Who gets the savings when manufacturing gets cheaper?\n1:12:20 Fred’s $50K aspiration for a $500K treatment\n1:19:44 Ferraris, cell therapy and factory capacity\n1:27:30 How incentives slow down automation\n\nSponsorship and business inquiries: business@latent.space",
+    "playability": "OK",
+    "choice": [
+      "Fred Parietti",
+      "Interview",
+      "Robotics",
+      0,
+      "Multiply Labs founder discussion of robotic automation for individualized cell-therapy manufacturing."
+    ],
+    "source": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "65RiSOu0ZX0",
+    "title": "raven-1: A Model for Evaluating Agent Trajectories",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-16",
+    "durationSeconds": 186,
+    "views": 1410,
+    "description": "raven-1 is a Trajectory Model from LangChain, a new type of model designed specifically to evaluate agent trajectories. It pushes the Pareto frontier on accuracy and cost, so it's cheap enough to use on every agent run, and it can analyze trajectories spanning millions of tokens.\n\nIn this video, Ankush Gola, co-founder and CTO of LangChain, explains why we built raven-1 and how it works. Long-running agents produce trajectories that often exceed hundreds of thousands of tokens. At that size, evaluating every trajectory with a frontier LLM costs too much and takes too long, so most teams only check a small sample.\n\nIn our internal benchmark, raven-1 delivers 90% of Claude Opus 5.5's accuracy at 450x lower cost. It costs $0.00075 per request plus $0.0025 per million input tokens. It also returns evidence spans, which let you jump directly to the messages and tool calls that support an evaluation result.\n\nraven-1 is free in LangSmith Online Evaluators until December 31, 2026. You can also call it on OpenRouter as langchain/raven-1 through the System One API, with or without LangSmith.\n\nChapters:\n0:00 Introducing raven-1, a trajectory model\n0:15 Why evaluating agent trajectories is hard\n0:52 Why decision models miss errors in long traces\n1:04 raven-1 accuracy and cost on the Pareto frontier\n1:30 Evidence spans and Show evidence in LangSmith\n2:00 How raven-1 works under the hood\n2:27 Evaluating every production trajectory\n2:42 How to use raven-1 in LangSmith and OpenRouter\n\nResources:\n→ Launch post: https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories\n→ How we built raven-1: https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories\n→ Docs: https://docs.langchain.com/langsmith/online-evaluations-trajectory-model\n→ Try it in LangSmith: https://smith.langchain.com/",
+    "playability": "OK",
+    "choice": [
+      "LangChain team",
+      "Talk",
+      "Agent",
+      0,
+      "Short technical introduction to raven-1 for scoring agent trajectories. Performance claims are not independently reproduced."
+    ],
+    "source": "https://www.youtube.com/watch?v=65RiSOu0ZX0",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "iMHmJ11AUNA",
+    "title": "How to Build a Coding Agent with LangSmith Managed Agents",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-07",
+    "durationSeconds": 181,
+    "views": 3991,
+    "description": "Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a person reviews and merges each PR before the game redeploys.\n\nThe second half opens the agent's directory. agent.py sets the name and the model, Claude Sonnet, and instructions.md points Patch at the game's repo and lays out how to handle each kind of request. A few more lines connect Slack, the GitHub MCP and a sandbox where Patch can run code safely, and deploying the whole agent takes one command.\n\nLangSmith Managed Agents (also known as Managed Deep Agents) lets you define an agent as a folder of files and run it on managed LangSmith infrastructure with the open source Deep Agents harness.\n\nChapters:\n0:00 Meet Patch, a Slack agent that writes GitHub PRs\n0:24 How to build a feature from a Slack thread\n1:08 A second change with the same flow\n1:27 What a coding agent needs to run\n1:41 How to define a Managed Deep Agent as a directory\n2:11 How to connect Slack and GitHub\n2:34 Adding a sandbox and deploying with one command\n\nResources:\n→ Building and Deploying Managed Agents (LangChain Academy Full Course): https://academy.langchain.com/courses/managed-agents→ Docs: https://docs.langchain.com/langsmith/python/managed-deep-agents-overview\n→ Deep Agents: https://www.langchain.com/deep-agents\n→ LangSmith: https://www.langchain.com/langsmith",
+    "playability": "OK",
+    "choice": [
+      "LangChain education team",
+      "Course",
+      "Agent",
+      0,
+      "Tutorial on building a coding agent with managed infrastructure."
+    ],
+    "source": "https://www.youtube.com/watch?v=iMHmJ11AUNA",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "ft1asCiFVGM",
+    "title": "Can You Really Trust an LLM Judge? Agent Eval Questions, Answered",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-07",
+    "durationSeconds": 367,
+    "views": 4527,
+    "description": "Divya Santhanam, an education engineer at LangChain, takes ten agent eval questions from developers and answers each one in under a minute. Start here if you're building your first eval suite or deciding whether a check belongs in code or with an LLM judge. Everything she covers works in LangSmith, whatever framework your agent is built on.\n\nChapters:\n0:00 Intro\n0:10 Where to start with agent evals\n0:42 Offline vs online evaluation\n1:15 The four types of agent evaluators\n1:59 Evals vs benchmarks\n2:31 Can you trust an LLM judge\n2:57 Evaluating agents not built with LangChain\n3:29 Code evaluators vs LLM judges\n4:06 Prebuilt evaluators and eval tools\n4:36 Evaluating an agent's trajectory\n5:10 How to cut eval costs\n5:44 LangChain Academy courses on evals\n\nResources:\n→ Improving Agents with Evals (LangChain Academy full course): https://academy.langchain.com/courses/improving-agents-with-evals\n→ LangSmith evaluation docs: https://docs.langchain.com/langsmith/evaluation\n→ Jev as an agent evaluator (the cost test): https://www.langchain.com/blog/jev-agent-evals-langsmith",
+    "playability": "OK",
+    "choice": [
+      "Divya Santhanam",
+      "Course",
+      "Agent",
+      0,
+      "Q&A on agent evaluation and reliability of LLM judges."
+    ],
+    "source": "https://www.youtube.com/watch?v=ft1asCiFVGM",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "jqRJYfaDUGs",
+    "title": "How to Build a QA Testing Agent with LangSmith Managed Agents",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-14",
+    "durationSeconds": 143,
+    "views": 4384,
+    "description": "Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team's homemade Tetris game gets a preview link on every pull request, but nobody clicks it, so bugs turn up after they ship. When he tags Quinn in Slack on a PR that adds a share button for high scores, Quinn reads the PR and opens the preview in a browser, where it plays until it gets a score and checks that the share link works. It reports back in the thread with what passed and a screenshot of each step.\n\nThe second half opens Quinn's directory, where instructions.md works as the job description and a skills folder holds the checklist for testing the game. Quinn loads that skill only when it needs it, so the instructions stay short. Each connection takes a few lines of code, and the whole agent deploys with one command.\n\nLangSmith Managed Agents (also known as Managed Deep Agents) lets you define an agent as a folder of files and run it on managed LangSmith infrastructure with the open source Deep Agents harness.\n\nChapters:\n0:00 Meet Quinn, a QA agent for the preview links nobody clicks\n0:23 How to test a pull request from a Slack thread\n0:53 What a QA agent needs to run\n1:07 How to define a Managed Deep Agent as a directory\n1:24 Adding a testing checklist as a skill\n1:41 How to give the agent GitHub and a browser\n2:03 Deploying the agent with one command\n\nResources:\n→ Building and Deploying Managed Agents course: https://academy.langchain.com/courses/managed-agents\n→ Managed Deep Agents docs: https://docs.langchain.com/langsmith/python/managed-deep-agents-overview\n→ LangSmith: https://www.langchain.com/langsmith",
+    "playability": "OK",
+    "choice": [
+      "Ishaan Lal",
+      "Course",
+      "Agent",
+      0,
+      "Tutorial on building a QA testing agent with browser tools."
+    ],
+    "source": "https://www.youtube.com/watch?v=jqRJYfaDUGs",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "mcpBgUjZcsY",
+    "title": "Andreea Bobu (MIT) - Towards Human-Aligned Robot Learning | Mila Robot Learning Seminar",
+    "channel": "Montreal Robotics",
+    "publishedAt": "2026-12-10",
+    "durationSeconds": 3695,
+    "views": 417,
+    "description": "Andreea Bobu (Assistant Professor at MIT) gives the talk \"Towards Human-Aligned Robot Learning\" at the Mila Robot Learning Seminar (Fall 2026). Recorded on Thursday, December 10, 2026, 11:00 ET.\n\nAll talks & schedule: https://montrealrobotics.ca/robotlearningseries/fall2026/\nSpeaker's website: https://www.mit.edu/~abobu/\n\nAbstract: Robots are becoming more capable: a single pretrained policy can now sort laundry or open a drawer in many valid ways. But while scale might eventually close the capability gap, it can’t close the alignment gap. Where a person keeps their medicine or which surfaces they consider off-limits is knowledge that is personal, specialized, or situational, so it has to come from the person. Unfortunately, human feedback is not as well behaved as what most of our learning algorithms assume. It is sparse: people only have the time or patience to give a handful of demonstrations or corrections. It is varied: different people phrase the same instruction in many ways and often omit things they want because they expect to be understood. Someone who asks the robot to “put away the wine glass” would probably not add that it should avoid the overfilled cupboard. And it is suboptimal: nonexperts can't attend to every aspect of a task at once, so their teaching will be inconsistent. The key insight in this talk is that pretrained models already have the common sense for base capability; what they’re missing is what the particular person wants. Treating them as correctable priors lets the robot save the person’s feedback for what only they can give. I will discuss three ways to do this: 1. when feedback is sparse, combine modalities that are incomplete in complementary ways, where language tells the robot what matters and demonstrations or physical corrections tell it how; 2. when feedback is varied, separate what the task is, which a pretrained policy already knows how to do, from what the person wants, which can be captured in a value map and used to adapt how the robot behaves in the world; and 3. when feedback is suboptimal, the robot should detect which aspects of the task were demonstrated imperfectly and ask targeted questions about those. Together, these directions show that as robots become more capable, the hard part shifts from teaching them skills to learning what each person wants from them.\n\nBio: Andreea Bobu is an Assistant Professor at MIT in AeroAstro and CSAIL. She leads the Collaborative Learning and Autonomy Research Lab (CLEAR Lab), where they develop autonomous agents that learn to do tasks for, with, and around people. Her goal is to ensure that these agents' behavior is consistent with human expectations, whether they interact with expert designers or novice users. She obtained her Ph.D. in Electrical Engineering and Computer Science at UC Berkeley with Anca Dragan in 2023. Prior to her Ph.D. she earned her Bachelor’s degree in Computer Science and Engineering from MIT in 2017. Her work has been recognized with two Amazon Research Awards, the Best Paper Award at HRI, a Best Paper Honorable Mention at T-RO, and the Emerging Research Award at the International Symposium on the Mathematics of Neuroscience. Before MIT, she was also a Research Scientist at the Robotics & AI Institute and an intern at NVIDIA in the Robotics Lab.",
+    "playability": "OK",
+    "choice": [
+      "Andreea Bobu",
+      "Talk",
+      "Robotics",
+      0,
+      "MIT research seminar on human-aligned robot learning. Organizer: https://montrealrobotics.ca/robotlearningseries/"
+    ],
+    "source": "https://www.youtube.com/watch?v=mcpBgUjZcsY",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "BV1R7m9zjEQc",
+    "title": "【简析】π1 (Pi1)：Make VLA Great Again?",
+    "channel": "从来你又调皮",
+    "publishedAt": "2026-12-16",
+    "durationSeconds": 943,
+    "views": 41,
+    "description": "等了 244 天，Physical Intelligence 终于带着 π1 回来了。\n这半年多，通用大模型一路高歌猛进。从操控机械臂夹起积木，到用灵巧手拧亮灯泡，一个问题也越来越难以回避——我们真的还需要专门训练 VLA 吗？\n有意思的是，在 PI 的论文中，π1 和 GPT-6.2 Astra 的任务规划均分仅相差 0.6 分，但到了真机上，π1 每小时成功完成的任务数却是对方的 6.7 倍。\n这中间的差距，究竟从何而来？\n这期视频，我们从 π0 一路聊到 π1，结合论文原图、消融实验和真机演示，深入拆解动作原生预训练、世界模型、强化学习与多层级具身推理，也聊聊我对 VLA 和通用大模型两条技术路线的看法。\n\n目前我们还没有拿到 π1 的 API，拿到之后会第一时间上真机实测，敬请期待！",
+    "uploadTimestamp": 1797462418,
+    "platformPublishedAt": "2026-12-17",
+    "dateNormalization": "UTC date; platform date is Asia/Shanghai",
+    "choice": [
+      "Conglai",
+      "Talk",
+      "Robotics",
+      0,
+      "Third-party technical commentary on pi1, action-native pretraining, world models and embodied reasoning. Claims have not been independently reproduced. Upload date normalized to UTC; Bilibili displays December 17 in China.",
+      "Pi1 Explained: Action-Native Pretraining and Embodied Reasoning",
+      "Conglai"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1R7m9zjEQc",
+    "checkedOn": "2026-12-16"
+  },
+  {
+    "videoId": "BV1VVmSzeEyW",
+    "title": "π1 如何让机器人自主完成长任务？从动作原生预训练到边做边规划",
+    "channel": "小智-Robotics",
+    "publishedAt": "2026-12-16",
+    "durationSeconds": 820,
+    "views": 165,
+    "description": "# π1 如何让机器人自主完成长任务？从动作原生预训练到边做边规划\n\n## 从一条订单看懂两层推理\n\n本期讲 Physical Intelligence 的 π1，结合论文《Action-native pre-training for long-horizon reasoning and dexterous control》和官方录像，把主视角、左右手腕录像放在一起看。从蓝卷进箱、黄卷越过箱沿，到折下纸板，分别检查有哪些步骤真的完成了。任务层维护进度，运动层解释手该怎么走，最后还得生成机器人能执行的连续控制量。\n\n## 训练和部署有什么区别\n\n从纯语言模型和自训练视觉编码器讲起，拆解理解主干、动作与视频生成专家、价值专家的分工。重点看联合训练时的信息流向，为什么让机器人学习未来画面，实际执行时却可以直接输出动作。再结合官网分组实验，核对移除推理、视频训练和优势条件各自影响了哪些指标。\n\n## 六分五十三秒应该怎样读\n\n物理任务跨度以专家遥操作时间衡量题目长度。视频把报告第 8 页关于“完成过半步骤的概率”和图 7 关于“任务进度”的表述放在一起，用两份订单讲清楚它们何时会给出不同答案。长任务里，完整模型每小时成功 9.8 次，不带推理是 6.5 次。它们都是一组任务的成绩，不能单独代表某条生产线的效率。\n\n## 适合谁看\n\n如果你在做 VLA 或评估机器人的现场表现，可以重点看最后几节。两种未见真机的任务进度、岗位适配后的家务演示、统一评测的任务跨度各自回答不同问题。欢迎收藏后对照论文原图，也欢迎在评论区分享你认为最难量化的一种失败。\n\n#π1 #PhysicalIntelligence #具身智能 #机器人 #人工智能",
+    "uploadTimestamp": 1797437811,
+    "platformPublishedAt": "2026-12-17",
+    "dateNormalization": "UTC date; platform date is Asia/Shanghai",
+    "choice": [
+      "Xiaozhi Robotics",
+      "Talk",
+      "Robotics",
+      0,
+      "Third-party paper explanation of pi1 long-horizon reasoning, video training and continuous control. Evaluation figures are attributed to the paper, not independently reproduced. Upload date normalized to UTC; Bilibili displays December 17 in China.",
+      "Pi1 for Long-Horizon Robot Tasks: Pretraining, Planning and Control",
+      "Xiaozhi Robotics"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1VVmSzeEyW",
+    "checkedOn": "2026-12-16"
+  }
+]

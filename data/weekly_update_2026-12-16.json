@@ -1,0 +1,48 @@
+{
+  "updatedOn": "2026-12-16",
+  "uploadWindow": [
+    "2026-12-07",
+    "2026-12-16"
+  ],
+  "baseCount": 1648,
+  "addedCount": 17,
+  "newTotal": 1665,
+  "removedCount": 0,
+  "addedIds": [
+    "ST-1674",
+    "ST-1675",
+    "ST-1676",
+    "ST-1677",
+    "ST-1678",
+    "ST-1679",
+    "ST-1680",
+    "ST-1681",
+    "ST-1682",
+    "ST-1683",
+    "ST-1684",
+    "ST-1685",
+    "ST-1686",
+    "ST-1687",
+    "ST-1688",
+    "ST-1689",
+    "ST-1690"
+  ],
+  "addedPlatforms": {
+    "YouTube": 15,
+    "Bilibili": 2
+  },
+  "addedSections": {
+    "Course": 10,
+    "Talk": 5,
+    "Interview": 2
+  },
+  "addedFocusAreas": {
+    "Agent": 12,
+    "Vision": 1,
+    "Robotics": 4
+  },
+  "backfills": [],
+  "datePolicy": "Upload dates normalized to UTC for the two Bilibili additions (platform displays December 17 in China). Collection date follows America/Los_Angeles December 16.",
+  "verification": "Primary YouTube watch-page and Bilibili detail metadata checked. Playback and subtitles not tested. Andrea Tagliasacchi seminar excluded: watch metadata unavailable.",
+  "seriesPolicy": "CME295 lecture 9 extends its existing 2026 series; CS230 lecture 8 has a distinct course series. Existing CS329Z series 1–16 is unchanged."
+}
