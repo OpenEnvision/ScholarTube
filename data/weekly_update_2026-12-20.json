@@ -1,0 +1,37 @@
+{
+  "updatedOn": "2026-12-20",
+  "uploadWindow": [
+    "2026-12-17",
+    "2026-12-20"
+  ],
+  "baseCount": 1665,
+  "addedCount": 7,
+  "newTotal": 1672,
+  "removedCount": 0,
+  "addedIds": [
+    "ST-1691",
+    "ST-1692",
+    "ST-1693",
+    "ST-1694",
+    "ST-1695",
+    "ST-1696",
+    "ST-1697"
+  ],
+  "addedPlatforms": {
+    "YouTube": 6,
+    "Bilibili": 1
+  },
+  "addedSections": {
+    "Talk": 1,
+    "Interview": 2,
+    "Course": 4
+  },
+  "addedFocusAreas": {
+    "Robotics": 1,
+    "Agent": 5,
+    "Vision": 1
+  },
+  "backfills": [],
+  "verification": "Primary YouTube watch-page and Bilibili detail metadata checked. Playback and subtitles not tested. Andrea Tagliasacchi seminar excluded: watch metadata unavailable.",
+  "seriesPolicy": "Existing course series preserved. Re-TikaRa computer-vision lesson 1 has an explicit series ID and lesson order; not a complete-course claim."
+}

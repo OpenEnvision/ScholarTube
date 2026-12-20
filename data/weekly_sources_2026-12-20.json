@@ -1,0 +1,137 @@
+[
+  {
+    "videoId": "sL-8eK8qtrY",
+    "title": "Nima Fazeli - Robots That Feel: Vision, Touch, and Learning for Dexterous Manipulation",
+    "channel": "Montreal Robotics",
+    "publishedAt": "2026-12-17",
+    "durationSeconds": 3570,
+    "views": 510,
+    "description": "Nima Fazeli (Associate Professor at University of Michigan) gives the talk \"Robots That Feel: Vision, Touch, and Learning for Dexterous Manipulation\" at the Mila Robot Learning Seminar (Fall 2026). Recorded on Thursday, December 17, 2026, 11:00 ET.\n\nAll talks & schedule: https://montrealrobotics.ca/robotlearningseries/fall2026/\nSpeaker's website: https://www.mmintlab.com/people/nima-fazeli/\n\nAbstract: Robots are increasingly capable of seeing and reasoning about the world, yet they still struggle with the physical interactions that people perform effortlessly: grasping, using tools, and adapting when things don't go as planned. In this talk, I will present our work on robots that combine vision, touch, and learning to manipulate objects in contact-rich settings. I will discuss how tactile sensing and physics-informed models make robot policies more reliable, how large-scale pretraining and language can help robots recover from errors and generalize across tasks, and how these ideas carry over to applications in manufacturing and logistics. I will close with lessons from deploying manipulation systems at scale and the open problems that remain in closing the gap between broadly capable models and dependable robots.\n\nBio: Nima Fazeli is an Associate Professor of Robotics, Electrical Engineering and Computer Science, and Mechanical Engineering at the University of Michigan, and an Amazon Scholar. He leads the Manipulation and Machine Intelligence (MMint) Lab, which focuses on intelligent and dexterous robotic manipulation. Nima received his Ph.D. from MIT in 2019, where he worked with Prof. Alberto Rodriguez. He earned his M.Sc. from the University of Maryland, College Park in 2014. His work has been recognized with the NSF CAREER Award, and supported by National Robotics Initiative and Advanced Manufacturing. His research has also been featured in major media outlets including The New York Times, CBS, CNN, and BBC.",
+    "playability": "OK",
+    "choice": [
+      "Nima Fazeli",
+      "Talk",
+      "Robotics",
+      0,
+      "University of Michigan research seminar on vision, tactile sensing and dexterous manipulation. Organizer: https://montrealrobotics.ca/robotlearningseries/"
+    ],
+    "source": "https://www.youtube.com/watch?v=sL-8eK8qtrY",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "videoId": "SX1e13JPYvA",
+    "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+    "channel": "Latent Space",
+    "publishedAt": "2026-12-17",
+    "durationSeconds": 4791,
+    "views": 8819,
+    "description": "LangChain built a coding agent and a sales agent. Now the team is debating whether to merge them. How many agents does one company actually need?\n\nHarrison Chase and Julia Schottenstein join swyx and Vibhu to walk through the agents they use at LangChain. We get into how Open SWE became Robin, what a sales rep can teach an agent after a call, and why the best evidence that a writing agent did its job might come long after the trace ends. Did anyone use the draft?\n\nThanks to Deepgram for sponsoring this episode. Hear the offer at 03:52. https://deepgram.com/?utm_source=latent-space&utm_medium=sponsored-podcast&utm_campaign=fy26_q4_brand_campaign&utm_term=latent-space&utm_content=host-read-youtube\n\nIn this episode\n• The agent that could eliminate every bug by deleting the repo\n• Who sets the spending limit on an agent?\n• How sales reps teach an agent between calls\n• When a proactive agent becomes the most annoying person in Slack\n• How Open SWE grew into Robin, LangChain’s internal generalist\n• One agent while you’re there, three specialists while you’re away?\n• Which corrections belong in memory and which belong in a skill?\n• How LangSmith Engine finds requests that keep going unanswered\n• What happens when your wearable remembers a conversation I never agreed to record?\n\nChapters\n00:00 Cold open\n00:51 LangChain’s $3B valuation and Raven-1\n03:52 Deepgram\n04:34 LangChain today\n07:01 Agent governance\n08:50 The Series C\n11:35 From tasks to goals\n15:20 Learning from feedback\n18:59 Zero bugs, zero code\n21:07 Agents in meetings\n22:24 The sales agent\n24:42 Company context\n29:07 Open SWE → Robin\n31:26 Writing with AI\n34:41 One generalist or three specialists?\n38:16 Memory and skills\n44:01 Where agents fail\n46:54 How LangSmith Engine spots recurring failures\n49:05 Goals and evals\n54:04 Unmet requests\n55:50 Workday and enterprise\n58:43 Managed agents\n1:03:41 Harness infrastructure\n1:07:48 Tools they use\n1:09:45 Wearable memory\n1:12:26 Recording and consent\n1:14:56 Personal agents\n1:17:17 What comes next?\n1:18:29 Closing thoughts\n\nFurther reading\nOur first conversation with Harrison  https://latent.space/p/langchain/\nLangChain’s Series C  https://www.langchain.com/blog/series-c\nHow LangChain built Raven-1  https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories\nOpen SWE  https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents\nLangSmith Engine  https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "playability": "OK",
+    "choice": [
+      "Harrison Chase; Julia Schottenstein",
+      "Interview",
+      "Agent",
+      0,
+      "LangChain interview on agent engineering, shared infrastructure and the boundaries between agent roles."
+    ],
+    "source": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "videoId": "5AC_gIAjrtg",
+    "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+    "channel": "Latent Space",
+    "publishedAt": "2026-12-18",
+    "durationSeconds": 3344,
+    "views": 4827,
+    "description": "When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later and with $7.8B ARR for 2027, the problem remains evergreen: How do you organize a team's context to ship it's most important work (now with agents)?\n\nIn this episode\n\n• Inside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05)\n• Bringing an agent to a meeting vs. sending it in your place\n• How Jira connects specs and team decisions to Claude Code, Codex and Cursor\n• How Teamwork Graph picks the context for one Jira issue and Rovo makes it searchable across apps\n• What DX learned from 340,000+ engineers across 500+ organizations\n• AI’s share of merged code hit 70% in October. How much of it stuck around?\n• How to get your best AI engineers out of the “wizard tower” and into the town square\n• Dex Horthy’s No AI Slop Manifesto and which changes can safely skip human review\n• If you pay by the story point, who gets to estimate the work?\n• How Atlassian uses Dia internally and why a browser needs a Linux VM to play tic-tac-toe\n\nCheck out Atlassian's AI SDLC Index for the latest DX data on how the software development lifecycle is evolving: https://fandf.co/4AoFRJ5\n\nFor the latest in developer tooling and Atlassian's innovation, head over to http://jira.dev\n\n\nChapters\n\n00:00 Cold open\n00:57 Covering Atlassian’s IPO\n03:31 Why the ticker is TEAM\n07:37 Pairing, delegation and autonomy\n09:30 From AI novice to AI native\n11:00 From prompts to software factories\n13:03 Building Story Factory\n15:12 From PRs to programmable assets\n16:05 The Loom demo and the Swift replica\n19:31 Why Atlassian started building Teamwork Graph\n23:12 How much context does a task need?\n25:26 Turning sessions into memories\n27:29 Beyond token leaderboards\n30:30 Comparing teams and companies\n32:52 How much AI code survives?\n37:01 Code review and the cost of output\n38:19 Paying by the story point\n40:52 The wizard tower\n42:19 The No AI Slop Manifesto\n45:18 A living software factory\n49:37 A costly overnight run\n51:20 The Browser Company, Arc and Dia\n54:29 Closing thoughts\n\nReferences\n\nMike Cannon-Brookes https://x.com/mcannonbrookes\nStory Factory by Eduardo Sonnino and David Hoang https://www.proofofconcept.pub/p/building-story-factory\nTeamwork Graph https://www.atlassian.com/platform/teamwork-graph\nTeamwork Graph CLI https://support.atlassian.com/organization-administration/docs/what-is-twg-cli/\nAtlassian AI SDLC Index https://www.atlassian.com/ai-sdlc-index\nDX’s April–October 2026 analysis https://getdx.com/blog/what-atlassian-s-ai-sdlc-index-shows-us-about-the-state-of-engineering/\nNo AI Slop Manifesto https://www.slopmanifesto.com/\nAgile Manifesto https://agilemanifesto.org/\nThe Browser Company joins Atlassian https://www.atlassian.com/blog/company-news/atlassian-acquires-the-browser-company\nDia https://www.diabrowser.com/",
+    "playability": "OK",
+    "choice": [
+      "Mike Cannon-Brookes",
+      "Interview",
+      "Agent",
+      0,
+      "Atlassian CEO discussion of enterprise agent adoption, delegation and the limits of fully autonomous software factories. Business figures and forecasts are speaker claims."
+    ],
+    "source": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "videoId": "ENfIOhcxbWg",
+    "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+    "channel": "AI Engineer",
+    "publishedAt": "2026-12-17",
+    "durationSeconds": 3705,
+    "views": 13407,
+    "description": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice notes, plus ideas for proactive alerts.\n\nSpeaker info:\n- https://www.jakubhojsan.com/\n- https://github.com/JakubHojsan/aie-code-personal-agent\n\nTimestamps:\n0:00 - Introduction and workshop setup\n7:08 - Exa search for personal agents\n10:22 - Search, contents and agent APIs\n13:35 - Search highlights and context efficiency\n17:26 - Personal agent architecture\n18:23 - Exa MCP and OpenRouter setup\n30:55 - Connecting the Exa API\n34:29 - Kernel browser setup\n38:31 - Mem0 memory integration\n42:45 - Linq messaging and webhooks\n45:30 - Messaging waitlists and alternatives\n57:43 - Rich cards, reactions and voice notes\n1:00:09 - Proactive alerts and next steps",
+    "playability": "OK",
+    "choice": [
+      "Jakub Hojsan",
+      "Course",
+      "Agent",
+      0,
+      "Exa hands-on workshop combining search, memory, browser tools and messaging in a personal agent."
+    ],
+    "source": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "videoId": "WROpppUJ_Hc",
+    "title": "Mining Agent Traces (Claude Code, Codex) with Raven-1",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-17",
+    "durationSeconds": 344,
+    "views": 4594,
+    "description": "LangChain launched Raven-1, a first of its kind trajectory model.\n\nWhat are trajectories? They are the steps an agent took to accomplish its goal\n\nWhat can you do by looking at trajectories? You can tell places it messed up, where you steered it with feedback (it can remember that for other threads), where you corrected a skill (it can update skill), where it ran into issues (it can remember how to get around those issues for future)\n\nRaven-1 lets you analyze traces cheaply and accurately. It is 90% as accurate as Opus 5.5 for 450x less price.\n\nIt's available on Open Router for free for a few weeks.\n\nIn this video, we should how to use it to analyze your Claude Code and Codex traces.\n\nSkill: https://github.com/hwchase17/agent-trace-analyzer\n\nOpenRouter: https://openrouter.ai/langchain/raven-1:free",
+    "playability": "OK",
+    "choice": [
+      "LangChain team",
+      "Course",
+      "Agent",
+      0,
+      "Technical walkthrough of using Raven-1 to inspect and evaluate coding-agent traces."
+    ],
+    "source": "https://www.youtube.com/watch?v=WROpppUJ_Hc",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "videoId": "uAgMfRIM4Wg",
+    "title": "What Is An Agent Benchmark?",
+    "channel": "LangChain",
+    "publishedAt": "2026-12-18",
+    "durationSeconds": 217,
+    "views": 4159,
+    "description": "An agent benchmark is a fixed set of tasks you run your agent on, and because the tasks stay the same, its score lets you compare models or versions of your agent. Divya Santhanam, Education Engineer at LangChain, uses a travel assistant that rebooks a canceled flight to show how a task is built in Harbor, the open source harness behind Terminal-Bench, and how its test checks the final state of the environment.\n\nShe then shows how to turn failed runs in your traces into a benchmark of your own, and how we built IssueBench to improve LangSmith Engine, running it on Harbor and comparing the results as experiments in LangSmith.\n\nChapters:\n0:00 What is an agent benchmark\n0:26 What benchmark tasks look like\n1:01 How a Harbor task works\n1:57 Public benchmarks like Terminal-Bench\n2:15 How to build your own benchmark from traces\n2:33 IssueBench for LangSmith Engine\n2:55 Running benchmarks on Harbor and LangSmith\n3:09 Hill climbing with eval-driven development\n\nResources:\n→ Improving Agents With Evals (free LangChain Academy course): https://academy.langchain.com/courses/improving-agents-with-evals\n→ LangSmith: https://www.langchain.com/langsmith\n→ Harbor: https://www.harborframework.com\n→ Terminal-Bench: https://www.tbench.ai",
+    "playability": "OK",
+    "choice": [
+      "LangChain education team",
+      "Course",
+      "Agent",
+      0,
+      "Short explanation of fixed-task benchmarks for comparing agent models and versions."
+    ],
+    "source": "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
+    "checkedOn": "2026-12-20"
+  },
+  {
+    "videoId": "BV1dNU9zEEVS",
+    "title": "计算机视觉系列 - 01期 YOLO目标检测：一张图进去，框和类别怎么出来的",
+    "channel": "亓翎_Re-TikaRa",
+    "publishedAt": "2026-12-20",
+    "uploadTimestamp": 1797797096,
+    "durationSeconds": 695,
+    "views": 0,
+    "description": "目标检测是计算机视觉里最常被用到的能力之一，这次从第一章开始把 YOLO 的原理讲清楚。\n\n这期不讲底层推导，也不做上手实操，只按数据怎么进、怎么出、怎么打分、怎么调参的顺序走一遍：单阶段检测为什么比两阶段快，backbone、neck、head 三段各干什么，网格怎么决定谁负责画框，IOU、置信度和置信度阈值怎么配合，以及 mAP50 和 mAP50-95 差在哪。最后再顺一遍 YOLO 的版本演化，和 n/s/m/l/x 五档规格的选型直觉。\n\n下一章进实战环节，想跟着动手的可以蹲一下。",
+    "choice": [
+      "Re-TikaRa",
+      "Course",
+      "Vision",
+      1,
+      "Creator overview of YOLO architecture, bounding boxes, confidence thresholds, IoU and mAP. Conceptual introduction, not a coding lab. Only lesson 1 is collected.",
+      "Computer Vision 1: How YOLO Produces Boxes and Classes",
+      "Re-TikaRa"
+    ],
+    "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1dNU9zEEVS",
+    "checkedOn": "2026-12-20"
+  }
+]
